@@ -84,6 +84,8 @@
           "Python",
           "C++ N-API",
           "Linux Systems & NUMA Compute Clusters",
+          "Multimodal Audio RAG (EmbeddingGemma 2 + MusicCoCa)",
+          "Neural Audio Synthesis (Magenta RealTime 2)",
           "Live-Coding Music (Strudel)"
         ]
       },
@@ -122,6 +124,16 @@
           {
             "@type": "SoftwareSourceCode",
             "position": 4,
+            "name": "strudel-projects",
+            "codeRepository": "https://github.com/CatoPaus/strudel-projects",
+            "mainEntityOfPage": "https://catopaus.github.io/strudel-studio/",
+            "programmingLanguage": "JavaScript",
+            "author": { "@id": "https://catopaus.github.io/#person" },
+            "description": "Public catalog of playable live-coding songs and selectively exported 48 kHz lossless WAV studio instruments for strudel.cc, published from the private Strudel Studio AI workbench (Gemini 4 Neon, EmbeddingGemma 2 + Magenta MusicCoCa Multimodal RAG v2, Magenta RealTime 2 instrument baking, and Mix + Stems Critique by Ear)."
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 5,
             "name": "Buollinvarjalus-manaidgarddiin",
             "codeRepository": "https://github.com/CatoPaus/Buollinvarjalus-manaidgarddiin",
             "url": "https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/",
@@ -129,15 +141,6 @@
             "programmingLanguage": "HTML",
             "author": { "@id": "https://catopaus.github.io/#person" },
             "description": "Interactive Northern Sámi (se-NO) fire-safety course studio (A2UI v1.0) and verified OKF v0.3 regulatory knowledge bundle grounded in 16 primary Lovdata/DSB/TEK17 sources with dual-voice Northern Sámi Neural TTS via UiT Divvun/GiellaLT."
-          },
-          {
-            "@type": "SoftwareSourceCode",
-            "position": 5,
-            "name": "strudel-projects",
-            "codeRepository": "https://github.com/CatoPaus/strudel-projects",
-            "programmingLanguage": "JavaScript",
-            "author": { "@id": "https://catopaus.github.io/#person" },
-            "description": "Live-coding songs and selectively exported lossless WAV studio instruments with standalone pattern.js files and deduplicated open-license sample pools for instant playback on strudel.cc."
           },
           {
             "@type": "SoftwareSourceCode",
@@ -711,6 +714,7 @@
         <a class="nav-btn" href="https://github.com/CatoPaus">GitHub</a>
         <a class="nav-btn" href="https://x.com/cato_paus">X / @cato_paus</a>
         <a class="nav-btn" href="/turboquant/">TurboQuant RFC</a>
+        <a class="nav-btn" href="/strudel-studio/">Strudel Studio</a>
         <a class="nav-btn" href="/llms.txt">llms.txt</a>
         <button class="nav-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">Theme: Auto</button>
       </div>
@@ -781,7 +785,7 @@
       </section>
 
       <h2 class="section-title"><span class="section-num">01 //</span> Featured Open-Source Projects</h2>
-      <section class="grid-3" aria-label="Featured Projects">
+      <section class="grid-2" aria-label="Featured Projects">
         <a class="card cyan" href="https://github.com/CatoPaus/open-knowledge-studio">
           <div>
             <div class="card-kicker">AI RESEARCH STUDIO · v2.0</div>
@@ -832,37 +836,67 @@
             <span class="arrow" aria-hidden="true">↗</span>
           </div>
         </a>
-      </section>
 
-      <h2 class="section-title"><span class="section-num">02 //</span> Live Interactive Demos &amp; Research Notes</h2>
-      <section class="grid-2" aria-label="Live Demos and Research Notes">
-        <a class="card emerald" href="/turboquant/">
+        <a class="card violet" href="https://github.com/CatoPaus/strudel-projects">
           <div>
-            <div class="card-kicker">RESEARCH RFC // WIRE SPECIFICATION</div>
-            <h3>TurboQuant Binary Chunk Spec &amp; Benchmarks</h3>
-            <p>Why transmit 15 KB of 64-bit float JSON per embedding when a 96-byte bit-packed Uint8Array chunk preserves similarity at 114 ns Hamming speed? Full wire spec, measured benchmarks &amp; BibTeX citation.</p>
+            <div class="card-kicker">MUSIC AI // STRUDEL STUDIO OUTPUT</div>
+            <h3>strudel-projects</h3>
+            <p>Playable live-coding tracks &amp; 48 kHz lossless WAV studio instruments for strudel.cc—published from my private Strudel Studio AI workbench.</p>
+            <p class="tech-note">Powered by Gemini 4 Neon, EmbeddingGemma 2 + MusicCoCa Multimodal RAG (3,014 samples), Magenta RT2 instrument baking &amp; Mix + Stems Critique by Ear.</p>
           </div>
           <div class="card-footer">
             <div class="pills">
-              <span class="pill">96 B / 768 dims</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">strudel.cc</span>
+              <span class="pill">MusicCoCa + RT2</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+      </section>
+
+      <h2 class="section-title"><span class="section-num">02 //</span> Live Interactive Demos &amp; Architecture Notes</h2>
+      <section class="grid-3" aria-label="Live Demos and Research Notes">
+        <a class="card emerald" href="/turboquant/">
+          <div>
+            <div class="card-kicker">RESEARCH RFC // WIRE SPEC</div>
+            <h3>TurboQuant Binary Chunk Spec</h3>
+            <p>Why transmit 15 KB of 64-bit float JSON per vector when a 96-byte packed Uint8Array chunk preserves similarity at 114 ns Hamming speed? Full spec, benchmarks &amp; BibTeX.</p>
+          </div>
+          <div class="card-footer">
+            <div class="pills">
+              <span class="pill">96 B / 768d</span>
               <span class="pill">-99.37% Wire</span>
-              <span class="pill">CITATION.cff</span>
             </div>
             <span class="arrow" aria-hidden="true">↗</span>
           </div>
         </a>
 
-        <a class="card violet" href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/">
+        <a class="card violet" href="/strudel-studio/">
           <div>
-            <div class="card-kicker">LIVE OKS v2.0 SHOWCASE // se-NO</div>
-            <h3>Buollinvárjalus mánáidgárddiin (Northern Sámi)</h3>
-            <p>Interactive fire-safety course studio for Norwegian kindergartens built with Open Knowledge Studio — 16 verified Lovdata/DSB/TEK17 primary sources, OKF v0.3 knowledge graph, and 13 min of dual-voice UiT Divvun/GiellaLT Neural TTS.</p>
+            <div class="card-kicker">ARCHITECTURE // MUSIC AI</div>
+            <h3>Inside Strudel Studio</h3>
+            <p>How my private workbench fuses EmbeddingGemma 2 + Magenta MusicCoCa RAG, Magenta RealTime 2 WAV baking, and Mix + Stems Critique by Ear to publish tracks to strudel.cc.</p>
           </div>
           <div class="card-footer">
             <div class="pills">
-              <span class="pill">Live Studio</span>
-              <span class="pill">OKF v0.3 · A2UI v1.0</span>
-              <span class="pill">Divvun Neural TTS</span>
+              <span class="pill">3,014 Samples</span>
+              <span class="pill">Critique by Ear</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+
+        <a class="card cyan" href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/">
+          <div>
+            <div class="card-kicker">LIVE OKS v2.0 SHOWCASE // se-NO</div>
+            <h3>Buollinvárjalus mánáidgárddiin</h3>
+            <p>Interactive Northern Sámi kindergarten fire-safety course studio — 16 verified Lovdata/DSB/TEK17 primary sources, OKF v0.3 graph &amp; 13 min of UiT Divvun/GiellaLT Neural TTS.</p>
+          </div>
+          <div class="card-footer">
+            <div class="pills">
+              <span class="pill">OKF v0.3 · A2UI</span>
+              <span class="pill">Divvun TTS</span>
             </div>
             <span class="arrow" aria-hidden="true">↗</span>
           </div>
@@ -884,11 +918,6 @@
               <td><a href="https://github.com/CatoPaus/Buollinvarjalus-manaidgarddiin">Buollinvarjalus-manaidgarddiin</a></td>
               <td>HTML · OKF v0.3 / se-NO</td>
               <td>Source &amp; verified <a href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/viz.html">OKF v0.3 knowledge graph explorer ↗</a> for the Northern Sámi kindergarten fire-safety course studio.</td>
-            </tr>
-            <tr>
-              <td><a href="https://github.com/CatoPaus/strudel-projects">strudel-projects</a></td>
-              <td>JavaScript · strudel.cc</td>
-              <td>Live-coding music tracks and selectively exported lossless WAV studio instruments with deduplicated sample pools for instant playback on <a href="https://strudel.cc">strudel.cc</a>.</td>
             </tr>
             <tr>
               <td><a href="https://github.com/CatoPaus/antigravity.google">antigravity.google</a></td>
