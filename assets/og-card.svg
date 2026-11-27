@@ -77,15 +77,15 @@
       <rect x="18" y="0" width="76" height="3" fill="#38BDF8" />
       <text x="20" y="32" class="mono" font-size="11.5" font-weight="600" fill="#38BDF8" letter-spacing="1">AI RESEARCH STUDIO</text>
       <text x="20" y="64" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">open-knowledge-studio</text>
-      <text x="20" y="94" class="sans" font-size="14" fill="#94A3B8">Grounded knowledge graphs, 0 npm deps</text>
+      <text x="20" y="94" class="sans" font-size="14" fill="#94A3B8">OKF v0.3 graphs &amp; A2UI, 0 npm deps</text>
     </g>
 
     <g transform="translate(364, 0)">
       <rect x="0" y="0" width="336" height="122" rx="12" fill="#0B111E" stroke="#1E293B" stroke-width="1.4" />
       <rect x="18" y="0" width="76" height="3" fill="#34D399" />
-      <text x="20" y="32" class="mono" font-size="11.5" font-weight="600" fill="#34D399" letter-spacing="1">C++ MEMORY COMPRESSION</text>
+      <text x="20" y="32" class="mono" font-size="11.5" font-weight="600" fill="#34D399" letter-spacing="1">C++ WIRE &amp; RAM COMPRESSION</text>
       <text x="20" y="64" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">genkit-turboquant-embedder</text>
-      <text x="20" y="94" class="sans" font-size="14" fill="#94A3B8">1-bit quantization, -96.8% vector RAM</text>
+      <text x="20" y="94" class="sans" font-size="14" fill="#94A3B8">-99.37% wire JSON · -96.88% RAM</text>
     </g>
 
     <g transform="translate(728, 0)">
