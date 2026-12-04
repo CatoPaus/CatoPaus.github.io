@@ -92,10 +92,10 @@
     <rect x="708" y="-23" width="11" height="24" rx="1.5" fill="#38BDF8" />
 
     <text x="0" y="48" class="sans" font-size="22" font-weight="500" fill="#CBD5E1">
-      Independent AI &amp; Systems Lab · Firebase Genkit · Gemini · Bare-Metal NUMA
+      Independent AI, Embedded C &amp; Hardware Lab · Genkit · Gemini · Bare-Metal NUMA
     </text>
     <text x="0" y="82" class="mono" font-size="15.5" fill="#64748B">
-      &gt; TypeScript · Python · C++ N-API · Google Antigravity 2.0 · 4-Socket Xeon Mesh
+      &gt; C · C++ N-API · TypeScript · Python · KiCad PCBs · 4-Socket Xeon Mesh
     </text>
   </g>
 

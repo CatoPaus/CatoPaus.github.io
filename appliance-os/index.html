@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI-Governed Embedded Linux &amp; C99 Appliance Silo — Cato Paus Skrede</title>
+  <meta name="description" content="How Cato Paus Skrede builds a single-silo Buildroot embedded Linux factory, zero-copy C99 KMS/DRM multi-screen presenter, and zero-allocation C99 arcade engine—governed end-to-end by AI rules, skills, specialized subagents, runtime lifecycle hooks, and a 57-check pre-flash QA gate." />
+  <meta name="author" content="Cato Paus Skrede" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://catopaus.github.io/appliance-os/" />
+  <link rel="alternate" type="text/plain" title="LLMs Context" href="https://catopaus.github.io/llms.txt" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Cato Paus Skrede" />
+  <meta property="og:title" content="AI-Governed Embedded Linux &amp; C99 Appliance Platform" />
+  <meta property="og:description" content="Single-silo Buildroot BR2_EXTERNAL OS factory + zero-copy C99 KMS/DRM multi-screen studio + zero-alloc C99 arcade runtime, orchestrated by rules, skills, subagents, lifecycle hooks &amp; a 57-check pre-flash QA gate." />
+  <meta property="og:url" content="https://catopaus.github.io/appliance-os/" />
+  <meta property="og:image" content="https://catopaus.github.io/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@cato_paus" />
+  <meta name="twitter:creator" content="@cato_paus" />
+  <meta name="twitter:title" content="AI-Governed Embedded Linux &amp; C99 Appliance Silo" />
+  <meta name="twitter:description" content="Single-silo Buildroot Linux factory, pure C99 KMS/DRM multi-screen engine &amp; zero-alloc arcade runtime governed by AI subagents, lifecycle hooks &amp; 57-check QA gates." />
+  <meta name="twitter:image" content="https://catopaus.github.io/assets/og-card.png" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://catopaus.github.io/appliance-os/#article",
+        "headline": "AI-Governed Embedded Linux & C99 Multi-Target Appliance Silo",
+        "description": "Architecture overview of a single-silo Buildroot BR2_EXTERNAL embedded Linux distribution factory, pure C99 KMS/DRM multi-screen presentation runtime with HDMI-CEC power cascades, and zero-allocation C99 arcade engine—governed by a Two-Tier AI Control Tower with rules, skills, specialized subagents, runtime lifecycle hooks, and a 6-tier 57-check pre-flash quality gate.",
+        "url": "https://catopaus.github.io/appliance-os/",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "author": {
+          "@type": "Person",
+          "@id": "https://catopaus.github.io/#person",
+          "name": "Cato Paus Skrede",
+          "url": "https://catopaus.github.io/"
+        },
+        "isPartOf": {
+          "@id": "https://catopaus.github.io/#website"
+        },
+        "keywords": [
+          "Embedded Linux",
+          "Buildroot BR2_EXTERNAL",
+          "ISO C99",
+          "Zero-Copy KMS DRM",
+          "HDMI-CEC Power Cascade",
+          "Zero-Allocation Game Loop",
+          "AI Agent Control Tower",
+          "Autonomous Subagents",
+          "Lifecycle Hooks",
+          "Pre-Flash QA Gate",
+          "Human-in-the-Middle Review",
+          "x86_64 ARMv7 ARM64"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #070b12;
+      --bg-surface: #0b111e;
+      --bg-surface-2: #0f172a;
+      --bg-pill: #0f172a;
+      --border: #1e293b;
+      --grid: rgba(30, 41, 59, 0.55);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent-cyan: #38bdf8;
+      --accent-emerald: #34d399;
+      --accent-violet: #a78bfa;
+      --accent-amber: #f59e0b;
+      --glow-amber: rgba(245, 158, 11, 0.14);
+      --glow-cyan: rgba(56, 189, 248, 0.12);
+      --mono: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --bg-page: #f8fafc;
+        --bg-surface: #ffffff;
+        --bg-surface-2: #f1f5f9;
+        --bg-pill: #ffffff;
+        --border: #cbd5e1;
+        --grid: rgba(203, 213, 225, 0.55);
+        --text-primary: #0f172a;
+        --text-secondary: #334155;
+        --text-muted: #475569;
+        --text-dim: #64748b;
+        --accent-cyan: #0284c7;
+        --accent-emerald: #059669;
+        --accent-violet: #7c3aed;
+        --accent-amber: #b45309;
+        --glow-amber: rgba(217, 119, 6, 0.09);
+        --glow-cyan: rgba(2, 132, 199, 0.09);
+      }
+    }
+
+    :root[data-theme="light"] {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-surface-2: #f1f5f9;
+      --bg-pill: #ffffff;
+      --border: #cbd5e1;
+      --grid: rgba(203, 213, 225, 0.55);
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --text-dim: #64748b;
+      --accent-cyan: #0284c7;
+      --accent-emerald: #059669;
+      --accent-violet: #7c3aed;
+      --accent-amber: #b45309;
+      --glow-amber: rgba(217, 119, 6, 0.09);
+      --glow-cyan: rgba(2, 132, 199, 0.09);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-page);
+      background-image:
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: 28px 28px;
+      color: var(--text-primary);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
+
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 20px; font-family: var(--mono); font-size: 12px;
+      color: var(--text-muted); flex-wrap: wrap;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 10px; }
+    .topbar-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .status-dot {
+      width: 8px; height: 8px; border-radius: 999px;
+      background: var(--accent-amber); box-shadow: 0 0 0 4px var(--glow-amber);
+    }
+    .nav-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 7px; border: 1px solid var(--border);
+      background: var(--bg-surface); color: var(--text-secondary);
+      font-family: var(--mono); font-size: 11.5px; cursor: pointer;
+    }
+    .nav-btn:hover { border-color: var(--accent-amber); color: var(--text-primary); }
+
+    .hero {
+      padding: 32px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      background:
+        radial-gradient(circle at 14% 20%, var(--glow-amber), transparent 52%),
+        radial-gradient(circle at 86% 80%, var(--glow-cyan), transparent 48%),
+        linear-gradient(135deg, var(--bg-surface), var(--bg-surface-2));
+    }
+    .kicker {
+      font-family: var(--mono); font-size: 11px; font-weight: 600;
+      letter-spacing: 1.1px; color: var(--accent-amber); margin-bottom: 10px;
+    }
+    .hero h1 {
+      margin: 0 0 12px; font-size: clamp(1.75rem, 3.8vw, 2.35rem);
+      font-weight: 800; letter-spacing: -0.025em; line-height: 1.2;
+    }
+    .hero p { margin: 0 0 18px; color: var(--text-secondary); font-size: 1.02rem; max-width: 74ch; }
+
+    .stat-row {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px; margin-top: 20px;
+    }
+    @media (max-width: 760px) {
+      .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero { padding: 24px 20px; }
+    }
+    .stat {
+      padding: 14px 16px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--bg-pill);
+    }
+    .stat-val { font-family: var(--mono); font-size: 1.25rem; font-weight: 800; color: var(--accent-amber); }
+    .stat-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+
+    .section-title {
+      display: flex; align-items: center; gap: 10px;
+      margin: 38px 0 14px; padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.15rem; font-weight: 700;
+    }
+    .section-num { font-family: var(--mono); font-size: 0.9rem; color: var(--accent-amber); }
+
+    .panel {
+      padding: 22px 24px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg-surface); margin-bottom: 16px;
+    }
+    .panel p { margin: 0; color: var(--text-secondary); font-size: 0.96rem; }
+    .panel p + p { margin-top: 12px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    @media (max-width: 820px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+
+    .card {
+      padding: 20px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg-surface);
+    }
+    .card h3 {
+      margin: 0 0 8px; font-family: var(--mono); font-size: 0.84rem;
+      letter-spacing: 0.7px; color: var(--accent-amber);
+    }
+    .card p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); line-height: 1.55; }
+
+    .table-wrap {
+      border-radius: 12px; border: 1px solid var(--border);
+      background: var(--bg-surface); overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+    tr:last-child td { border-bottom: none; }
+    th {
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.6px;
+      color: var(--text-muted); background: var(--bg-surface-2);
+    }
+    code { font-family: var(--mono); font-size: 0.88em; color: var(--accent-cyan); }
+
+    footer {
+      margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+      font-family: var(--mono); font-size: 11.5px; color: var(--text-dim);
+    }
+    footer a { color: var(--text-muted); }
+    footer a:hover { color: var(--accent-amber); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topbar" aria-label="Primary">
+      <div class="topbar-left">
+        <span class="status-dot" aria-hidden="true"></span>
+        <a href="/">← CATOPAUS.GITHUB.IO</a>
+        <span>/ APPLIANCE OS SILO</span>
+      </div>
+      <div class="topbar-actions">
+        <a class="nav-btn" href="https://github.com/CatoPaus">GitHub</a>
+        <a class="nav-btn" href="/strudel-studio/">Strudel Studio</a>
+        <a class="nav-btn" href="/">Main Lab</a>
+        <button class="nav-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">Theme: Auto</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="kicker">PRIVATE ARCHITECTURE CASE STUDY // EMBEDDED LINUX + ISO C99 + AI GOVERNANCE</div>
+      <h1>A Single-Silo Embedded Linux &amp; C99 Appliance Platform — Governed End-to-End by AI Agents</h1>
+      <p>
+        Alongside my public AI tooling, I build a private embedded Linux distribution silo (<code>Buildroot BR2_EXTERNAL</code>) and pure ISO C99 runtimes for multi-screen presentation walls, arcade cabinets, and diagnostic hardware—orchestrated end-to-end by repository-native <strong>rules, skills, specialized subagents, runtime lifecycle hooks, and a 57-check pre-flash QA gate</strong>.
+      </p>
+
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-val">&lt; 2 sec</div>
+          <div class="stat-label">Read-only rootfs appliance boot</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">3 Archs</div>
+          <div class="stat-label">x86_64 · ARMv7-A · ARM64 silo</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">57 Checks</div>
+          <div class="stat-label">6-tier pre-flash QA certification</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">0 Heap</div>
+          <div class="stat-label">Frame-loop allocs in C99 runtimes</div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <h2 class="section-title"><span class="section-num">01 //</span> In Plain English — Why Build a Single Distribution Silo?</h2>
+      <div class="panel">
+        <p>
+          Dedicated hardware machines—like arcade cabinets, pinball platforms, and multi-TV showroom walls—have to survive sudden power cuts, boot in under two seconds without flickering, and update cleanly without bricking a machine in the field.
+        </p>
+        <p>
+          Instead of hand-maintaining separate Linux installs per device, everything lives in <strong>one reproducible Buildroot silo</strong>. One lean base OS (~70–150 MB) powers x86_64, ARMv7, and ARM64 boards alike, while pure C99 runtimes (a multi-screen presentation studio/player and a 60 FPS arcade game engine) drop in as cryptographically verified, atomically swapped payloads—all built, tested, and verified through an AI Control Tower with hard runtime guardrails.
+        </p>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">02 //</span> Four Pillars of the Unified Distribution Silo</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>01 // SINGLE-SILO BUILDROOT OS FACTORY</h3>
+          <p>
+            An out-of-tree <code>BR2_EXTERNAL</code> tree compiles reproducible, read-only-rootfs images across <strong>x86_64</strong>, <strong>ARMv7-A (i.MX6)</strong>, and <strong>ARM64 (RPi 4/5)</strong>, plus a hybrid UEFI/ARM64 diagnostic &amp; provisioning USB. Base OS images (~70–150 MB) stay completely decoupled from applications and run under chipset hardware watchdogs (<code>/dev/watchdog</code>).
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>02 // SELF-HOSTED FLEET CDN &amp; ATOMIC DELIVERY</h3>
+          <p>
+            A Python HTTP/Range artifact delivery hub publishes immutable, versioned OS disk images (<code>.img.zst</code>), decoupled game/app release bundles (<code>.tar.zst</code>), microcontroller firmware (<code>.uf2</code> / <code>.bin</code>), and Raspberry Pi net-boot assets into a SHA-256 verified <code>catalog.json</code> manifest—streaming directly into atomic symlink releases (<code>current -&gt; releases/&lt;ver&gt;</code>) or &lt;30s offline USB sideloads.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>03 // PURE C99 MULTI-SCREEN &amp; ARCADE RUNTIMES</h3>
+          <p>
+            Two zero-bloat ISO C99 runtimes plug directly into the silo: a desktop multi-screen composer (<code>CUI</code>) + zero-copy <strong>GBM / KMSDRM</strong> 60 FPS player (<code>&lt;1%</code> idle CPU, 32×32 cache-tiled portrait transpose, bidirectional <strong>HDMI-CEC</strong> power cascades down to ~1.5W), and a locked-60-Hz <strong>zero-allocation arcade engine</strong> (<code>Gunslinger</code>, zero frame-loop <code>malloc</code>/<code>free</code>, portable <code>evdev</code> hotplug).
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>04 // TWO-TIER AI CONTROL TOWER &amp; RUNTIME HOOKS</h3>
+          <p>
+            Every OS image, CDN release, C99 build, and hardware calibration is governed by repository-native <strong>rules, skills, and specialized Tier-2 subagents</strong> (multi-arch build orchestrator, C99 appliance shell, presenter, arcade engine, CDN manager, input/evdev, display calibrator, payload provisioner, and adversarial QA gatekeeper)—enforced by runtime lifecycle hooks and a 57-check pre-flash gate.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">03 //</span> AI Governance, Lifecycle Hooks &amp; Pre-Flash Gates</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Layer</th>
+              <th>Mechanism</th>
+              <th>What It Enforces Automatically</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Two-Tier Delegation</strong></td>
+              <td>Control Tower Supervisor + Specialized Tier-2 Subagents</td>
+              <td>Keeps orchestration decoupled from hands-on C99/Buildroot work; uses peer-to-peer handovers (<code>Worker -&gt; Build Orchestrator -&gt; QA Gatekeeper</code>) and hybrid model tiering.</td>
+            </tr>
+            <tr>
+              <td><strong>Hardware Firewall Hook</strong></td>
+              <td><code>PreToolUse</code> hook intercepting shell commands</td>
+              <td>Blocks any write/deploy command targeting read-only golden prototype hardware and auto-injects <code>timeout --kill-after=5s 30s</code> on unguarded SSH/SCP calls.</td>
+            </tr>
+            <tr>
+              <td><strong>HITM Review Gate</strong></td>
+              <td><code>Stop</code> lifecycle hook</td>
+              <td>Prevents autonomous agents from self-approving checklists (rejecting pre-checked boxes) so a human operator explicitly signs off before hardware deployment.</td>
+            </tr>
+            <tr>
+              <td><strong>6-Tier Pre-Flash QA</strong></td>
+              <td><code>verify_preflash.sh</code> (57 checks + visual audits)</td>
+              <td>Validates dynamic ELF linkage, kernel DRM configs, UEFI/GRUB/U-Boot bootloaders, Mesa fallbacks, decoupled rootfs invariants, safety boundaries, and real PNG framebuffer screenshots.</td>
+            </tr>
+            <tr>
+              <td><strong>Zero-Boilerplate Onboarding</strong></td>
+              <td>Dynamic hardware registry (<code>boards/*.json</code>) &amp; probe CLI</td>
+              <td>Auto-loads specs, rules, skills, and verified board profiles on Turn 1 without copying prior chat history; compiles C99 test builds under <code>-Wall -Wextra -Werror</code> + ASan/UBSan.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">04 //</span> Core Stack Across the Silo</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>EMBEDDED LINUX &amp; FLEET CDN</h3>
+          <p><code>Buildroot BR2_EXTERNAL</code>, U-Boot &amp; GRUB fastboot, read-only rootfs, Python HTTP/Range CDN (<code>catalog.json</code>, SHA-256 <code>.img.zst</code> / <code>.tar.zst</code> / <code>.uf2</code>), RPi net-boot staging, and atomic symlink updates.</p>
+        </div>
+        <div class="card">
+          <h3>PURE ISO C99 GRAPHICS &amp; I/O</h3>
+          <p>Zero-copy <code>GBM / KMSDRM</code> scanout, OpenGL ES / software rasterizers with rotated-AABB frustum culling, <code>CUI</code> immediate-mode UI, <code>Gunslinger</code> 60 Hz engines, <code>evdev</code>/<code>inotify</code>, and <code>/dev/cec0</code> HDMI-CEC.</p>
+        </div>
+        <div class="card">
+          <h3>AUTONOMOUS ENGINEERING</h3>
+          <p>Repository-local <code>.agents/</code> rules, skills, persona subagents, <code>PreToolUse</code> &amp; <code>Stop</code> lifecycle hooks, deterministic pre-flash CI gates, and hardware-in-the-loop visual verification.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <span>EOF // Cato Paus Skrede · AI-Governed Embedded Linux &amp; C99 Silo</span>
+      <span>
+        <a href="/">Home</a> ·
+        <a href="/turboquant/">TurboQuant RFC</a> ·
+        <a href="/strudel-studio/">Strudel Studio</a> ·
+        <a href="/llms.txt">llms.txt</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('theme-toggle');
+      const root = document.documentElement;
+      const order = ['auto', 'dark', 'light'];
+      let idx = 0;
+
+      function apply(mode) {
+        if (mode === 'auto') {
+          root.removeAttribute('data-theme');
+          btn.textContent = 'Theme: Auto';
+        } else {
+          root.setAttribute('data-theme', mode);
+          btn.textContent = 'Theme: ' + mode.charAt(0).toUpperCase() + mode.slice(1);
+        }
+      }
+
+      const saved = localStorage.getItem('theme');
+      if (saved && order.includes(saved)) {
+        idx = order.indexOf(saved);
+        apply(saved);
+      }
+
+      btn.addEventListener('click', function () {
+        idx = (idx + 1) % order.length;
+        const mode = order[idx];
+        localStorage.setItem('theme', mode);
+        apply(mode);
+      });
+    })();
+  </script>
+</body>
+</html>

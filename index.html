@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Cato Paus Skrede (@CatoPaus) — Independent AI &amp; Systems Lab</title>
-  <meta name="description" content="Cato Paus Skrede (@CatoPaus) — Independent programmer exploring AI tools, native C++ performance, and bare-metal home compute servers. Open-source projects in TypeScript, Python, C++ N-API, Firebase Genkit &amp; Google Gemini." />
+  <title>Cato Paus Skrede (@CatoPaus) — Independent AI, C/C++ &amp; Hardware Lab</title>
+  <meta name="description" content="Cato Paus Skrede (@CatoPaus) — Independent programmer &amp; hardware builder working across AI tools, ISO C/C++, custom embedded controllers, KiCad PCBs, C game/arcade systems, and bare-metal Linux servers." />
   <meta name="author" content="Cato Paus Skrede" />
   <meta name="robots" content="index, follow" />
   <meta name="google-site-verification" content="loqv8UNj_Cx06EGhxkj7gAbBz-uHTgYg0-kB8dQ0gds" />
@@ -14,8 +14,8 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Cato Paus Skrede" />
-  <meta property="og:title" content="Cato Paus Skrede (@CatoPaus) — Independent AI &amp; Systems Lab" />
-  <meta property="og:description" content="Independent programmer exploring AI tools, native C++ compression, and home-lab Xeon compute clusters—built cleanly with zero bloat." />
+  <meta property="og:title" content="Cato Paus Skrede (@CatoPaus) — Independent AI, C/C++ &amp; Hardware Lab" />
+  <meta property="og:description" content="Independent programmer &amp; hardware builder exploring AI tooling, C/C++ embedded &amp; game systems, KiCad PCBs, and bare-metal Xeon compute clusters—with zero bloat." />
   <meta property="og:url" content="https://catopaus.github.io/" />
   <meta property="og:image" content="https://catopaus.github.io/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -28,7 +28,7 @@
   <meta name="twitter:site" content="@cato_paus" />
   <meta name="twitter:creator" content="@cato_paus" />
   <meta name="twitter:title" content="Cato Paus Skrede (@CatoPaus)" />
-  <meta name="twitter:description" content="Independent programmer exploring AI tools, native C++ compression, and bare-metal home servers—built cleanly with zero bloat." />
+  <meta name="twitter:description" content="Independent programmer &amp; hardware builder exploring AI tooling, C/C++ embedded &amp; game systems, KiCad PCBs, and bare-metal Xeon clusters—with zero bloat." />
   <meta name="twitter:image" content="https://catopaus.github.io/assets/og-card.png" />
 
   <!-- Structured Data for Google & AI Search Grounding -->
@@ -65,13 +65,19 @@
         "alternateName": ["Cato Paus", "CPS", "@CatoPaus", "@cato_paus"],
         "url": "https://catopaus.github.io/",
         "mainEntityOfPage": "https://catopaus.github.io/",
-        "jobTitle": "Independent Programmer & AI Systems Builder",
-        "description": "Independent programmer and systems builder exploring Firebase Genkit, Google Gemini, native C++ memory compression, and bare-metal Linux compute clusters.",
+        "jobTitle": "Independent Programmer, Embedded & AI Systems Builder",
+        "description": "Independent programmer and hardware/systems builder working across AI developer tooling (Firebase Genkit, Google Gemini), ISO C & C++ (embedded RP2350B/PIO firmware, N-API, custom game/arcade systems), KiCad PCB design, Buildroot embedded Linux, and bare-metal Xeon compute clusters.",
         "sameAs": [
           "https://github.com/CatoPaus",
           "https://x.com/cato_paus"
         ],
         "knowsAbout": [
+          "C (ISO C99)",
+          "C++ (N-API & Embedded Firmware)",
+          "RP2350B / RP2040 Microcontrollers & PIO Assembly",
+          "KiCad PCB & Hardware Design",
+          "Embedded Linux (Buildroot)",
+          "C Game & Arcade Systems",
           "Artificial Intelligence Tooling",
           "Firebase Genkit",
           "Google Gemini API",
@@ -81,9 +87,9 @@
           "Agent-to-UI (A2UI v1.0)",
           "1-bit Polar Quantization",
           "TypeScript",
+          "JavaScript",
           "Python",
-          "C++ N-API",
-          "Linux Systems & NUMA Compute Clusters",
+          "Bash / Linux Systems & NUMA Compute Clusters",
           "Multimodal Audio RAG (EmbeddingGemma 2 + MusicCoCa)",
           "Neural Audio Synthesis (Magenta RealTime 2)",
           "Live-Coding Music (Strudel)"
@@ -279,6 +285,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      white-space: nowrap;
     }
 
     .status-dot {
@@ -298,7 +305,7 @@
     .topbar-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 7px;
       flex-wrap: wrap;
     }
 
@@ -306,13 +313,13 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 12px;
+      padding: 5px 10px;
       border-radius: 7px;
       border: 1px solid var(--border);
       background: var(--bg-surface);
       color: var(--text-secondary);
       font-family: var(--mono);
-      font-size: 11.5px;
+      font-size: 11px;
       cursor: pointer;
       transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
     }
@@ -712,9 +719,10 @@
       </div>
       <div class="topbar-actions">
         <a class="nav-btn" href="https://github.com/CatoPaus">GitHub</a>
-        <a class="nav-btn" href="https://x.com/cato_paus">X / @cato_paus</a>
-        <a class="nav-btn" href="/turboquant/">TurboQuant RFC</a>
+        <a class="nav-btn" href="https://x.com/cato_paus">X</a>
+        <a class="nav-btn" href="/turboquant/">TurboQuant</a>
         <a class="nav-btn" href="/strudel-studio/">Strudel Studio</a>
+        <a class="nav-btn" href="/appliance-os/">Appliance OS</a>
         <a class="nav-btn" href="/llms.txt">llms.txt</a>
         <button class="nav-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">Theme: Auto</button>
       </div>
@@ -727,7 +735,7 @@
       <span class="corner br" aria-hidden="true"></span>
 
       <div class="hero-meta">
-        <span class="hero-tag">INDEPENDENT LAB // PROGRAMMING &amp; AI</span>
+        <span class="hero-tag">INDEPENDENT LAB // AI, EMBEDDED C &amp; HARDWARE</span>
         <span class="tars-pill">TARS_SETTINGS :: ZERO-BLOAT 100%</span>
       </div>
 
@@ -737,7 +745,7 @@
       </h1>
 
       <p class="hero-lead">
-        Independent programmer &amp; systems builder exploring new AI tools, native C++ performance, and bare-metal home servers—building open-source software just to see how far code and silicon can go.
+        Independent programmer &amp; hardware builder working across AI tools, C/C++ systems, custom KiCad PCBs &amp; embedded controllers, and bare-metal home servers—building just to see how far code and silicon can go.
       </p>
       <p class="hero-quote">
         &gt; "I have a cue light I can use to show you when I'm joking, if you like." — TARS
@@ -756,30 +764,36 @@
       <section aria-label="In Plain English">
         <div class="story-box">
           <p>
-            If you landed here wondering what I actually spend my time doing: I treat programming like a workshop. Instead of just using off-the-shelf apps, I like pulling new AI technologies apart, wiring them directly to real hardware at home, and building clean, fast tools with zero unnecessary bloat.
+            If you landed here wondering what I actually spend my time doing: I treat programming and electronics like a workshop. Instead of just using off-the-shelf apps, I like pulling new AI technologies apart, wiring them directly to real hardware at home, and building clean, fast tools with zero unnecessary bloat.
           </p>
           <p>
-            Everything below is open-source exploration—from making AI assistants keep track of real sources on disk, to writing low-level C++ math that shrinks memory usage by 96.8%, to linking old server workstations into a home compute cluster that speaks with <em>Interstellar</em> voices when a job finishes.
+            Alongside the open-source AI, audio, and server projects below, I also design <strong>custom embedded controllers</strong>, <strong>KiCad circuit boards (PCBs)</strong>, <strong>Buildroot embedded Linux images</strong>, and <strong>C game/arcade systems</strong>—spanning everything from bare microcontrollers and C99 firmware up to multi-processor Xeon clusters that speak with <em>Interstellar</em> voices.
           </p>
         </div>
-        <div class="grid-3">
+        <div class="grid-2">
           <div class="stack-card">
             <div class="stack-header" style="color: var(--accent-cyan);">
-              <span class="dot cyan"></span>SMARTER AI RESEARCH
+              <span class="dot cyan"></span>SMARTER AI RESEARCH &amp; MUSIC
             </div>
-            <p>Turning messy AI chat threads into organized, source-checked knowledge maps stored right on your own computer.</p>
+            <p>Turning messy AI chats into source-checked knowledge maps on disk, plus an AI music studio that bakes 48 kHz instruments and listens to its own mix by ear.</p>
           </div>
           <div class="stack-card">
             <div class="stack-header" style="color: var(--accent-emerald);">
-              <span class="dot emerald"></span>TINY MEMORY FOOTPRINT
+              <span class="dot emerald"></span>C++ SPEED &amp; TINY FOOTPRINTS
             </div>
-            <p>Writing custom C++ math that compresses giant AI search tables so much more fits into ordinary hardware.</p>
+            <p>Writing low-level C++ math that compresses AI search vectors by 99.37% over the wire and 96.88% in RAM so much more fits into ordinary hardware.</p>
           </div>
           <div class="stack-card">
             <div class="stack-header" style="color: var(--accent-amber);">
               <span class="dot amber"></span>HOME SUPERCOMPUTER
             </div>
-            <p>Wiring two used multi-processor Dell workstations into a 64-thread home lab that wakes on demand and talks back.</p>
+            <p>Wiring two used multi-processor Dell workstations into a 64-thread, 192 GB ECC home compute lab that sleeps until needed, wakes on demand, and talks back.</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-header" style="color: var(--accent-violet);">
+              <span class="dot violet"></span>CUSTOM PCBS, EMBEDDED C &amp; ARCADE
+            </div>
+            <p>Designing custom KiCad circuit boards, RP2350B microcontroller controllers, Buildroot embedded Linux images, and fast bare-metal C game/arcade systems.</p>
           </div>
         </div>
       </section>
@@ -856,7 +870,7 @@
       </section>
 
       <h2 class="section-title"><span class="section-num">02 //</span> Live Interactive Demos &amp; Architecture Notes</h2>
-      <section class="grid-3" aria-label="Live Demos and Research Notes">
+      <section class="grid-2" aria-label="Live Demos and Research Notes">
         <a class="card emerald" href="/turboquant/">
           <div>
             <div class="card-kicker">RESEARCH RFC // WIRE SPEC</div>
@@ -867,6 +881,7 @@
             <div class="pills">
               <span class="pill">96 B / 768d</span>
               <span class="pill">-99.37% Wire</span>
+              <span class="pill">CITATION.cff</span>
             </div>
             <span class="arrow" aria-hidden="true">↗</span>
           </div>
@@ -881,7 +896,24 @@
           <div class="card-footer">
             <div class="pills">
               <span class="pill">3,014 Samples</span>
+              <span class="pill">48 kHz RT2</span>
               <span class="pill">Critique by Ear</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+
+        <a class="card amber" href="/appliance-os/">
+          <div>
+            <div class="card-kicker">ARCHITECTURE // EMBEDDED LINUX + C99</div>
+            <h3>AI-Governed Embedded Linux &amp; C99 Silo</h3>
+            <p>A single-silo Buildroot factory (&lt;2s boot across x86_64/ARMv7/ARM64), zero-copy C99 KMS/DRM multi-screen presenter with HDMI-CEC cascades, and zero-alloc C99 arcade engine—run by rules, skills, subagents, lifecycle hooks &amp; a 57-check pre-flash QA gate.</p>
+          </div>
+          <div class="card-footer">
+            <div class="pills">
+              <span class="pill">Buildroot · C99</span>
+              <span class="pill">KMSDRM · CEC</span>
+              <span class="pill">57-Check QA Gate</span>
             </div>
             <span class="arrow" aria-hidden="true">↗</span>
           </div>
@@ -895,6 +927,7 @@
           </div>
           <div class="card-footer">
             <div class="pills">
+              <span class="pill">Live Studio</span>
               <span class="pill">OKF v0.3 · A2UI</span>
               <span class="pill">Divvun TTS</span>
             </div>
@@ -962,21 +995,21 @@
             <span class="dot emerald"></span>LANGUAGES &amp; NATIVE
           </div>
           <ul>
-            <li>TypeScript &amp; Node.js (0-Dep)</li>
-            <li>C++ N-API / node-gyp Bindings</li>
-            <li>Python (Stdlib Tooling)</li>
-            <li>Bash / Linux System Tooling</li>
+            <li>C (ISO C99, Embedded &amp; Games)</li>
+            <li>C++ (N-API, RP2350B &amp; PIO)</li>
+            <li>TypeScript, JavaScript &amp; Python</li>
+            <li>Bash &amp; Embedded Linux (Buildroot)</li>
           </ul>
         </div>
 
         <div class="stack-card">
           <div class="stack-header" style="color: var(--accent-amber);">
-            <span class="dot amber"></span>INFRA &amp; HARDWARE
+            <span class="dot amber"></span>HARDWARE &amp; INFRA
           </div>
           <ul>
+            <li>KiCad PCBs &amp; Custom Controllers</li>
             <li>Dual-Socket NUMA &amp; cgroups</li>
-            <li>systemd &amp; Hardware Telemetry</li>
-            <li>Git Worktree Orchestration</li>
+            <li>Git Worktrees &amp; systemd</li>
             <li>S5 Wake-on-LAN &amp; Local IoT</li>
           </ul>
         </div>

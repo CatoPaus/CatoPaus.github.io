@@ -1,6 +1,6 @@
 # Cato Paus Skrede (@CatoPaus)
 
-> Independent programmer & systems builder exploring new AI tools, native C++ performance, bare-metal home servers, and live-coding music in TypeScript, Python, C++ N-API, Firebase Genkit & Google Gemini.
+> Independent programmer & hardware/systems builder working across AI developer tooling, ISO C & C++ systems, custom embedded controllers & KiCad PCBs, C game/arcade systems, bare-metal home servers, and live-coding music.
 
 ## Identity
 - Full Name: Cato Paus Skrede
@@ -16,6 +16,7 @@
 - [strudel-projects](https://github.com/CatoPaus/strudel-projects) ([Inside Strudel Studio Architecture](https://catopaus.github.io/strudel-studio/)): Public repository of playable live-coding songs, standalone `pattern.js` tracks, lean per-song `strudel.json` manifests, and deduplicated 48 kHz lossless WAV studio instruments for instant playback on https://strudel.cc — published from Cato's private **Strudel Studio** monorepo (Gemini 4 Neon Interactions API, dual-encoder `EmbeddingGemma 2` + Google Magenta `MusicCoCa` ONNX Multimodal RAG v2 over `3,014` samples, offline **Google Magenta RealTime 2** `mrt2_small` + `SpectroStream` chromatic instrument baking, Magenta GMD grooves, Yamaha DX7 FM patches, Magenta Coconet SATB harmony, Lakh MIDI 27,635-song catalog, and closed-loop Mix + Stems `Critique by Ear`).
 
 ## Live Interactive Demos & Architecture Notes
+- [AI-Governed Embedded Linux & C99 Appliance Silo](https://catopaus.github.io/appliance-os/): Case study on building a single-silo Buildroot `BR2_EXTERNAL` Linux factory (<2s boot across x86_64/ARMv7/ARM64), a self-hosted Python HTTP/Range Fleet CDN (`catalog.json`, SHA-256 `.img.zst`/`.tar.zst`/`.uf2` & RPi net-boot delivery), a pure C99 zero-copy KMS/DRM multi-screen presenter with bidirectional HDMI-CEC power cascades, and a zero-allocation C99 arcade engine—governed end-to-end by repository-native rules, skills, specialized Tier-2 subagents, `PreToolUse`/`Stop` runtime lifecycle hooks, and a 6-tier 57-check pre-flash QA gate.
 - [Strudel Studio Architecture](https://catopaus.github.io/strudel-studio/): Deep-dive overview of the private Strudel Studio multimodal music AI workbench and selective lossless publishing pipeline to `CatoPaus/strudel-projects` and `strudel.cc`.
 - [Buollinvárjalus mánáidgárddiin (se-NO)](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/) ([Knowledge Graph Explorer](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/viz.html) · [GitHub Repo](https://github.com/CatoPaus/Buollinvarjalus-manaidgarddiin)): Interactive Northern Sámi fire-safety course studio (`A2UI v1.0`) and verified `OKF v0.3` regulatory knowledge bundle grounded in 16 Lovdata Open Data (NLOD 2.0), DSB, DiBK TEK17, Udir, and Helsedirektoratet sources, featuring 13 minutes of dual-voice Northern Sámi Neural TTS (`Biret` & `Máhtte`) via UiT Divvun/GiellaLT.
 - [TurboQuant Binary Chunk Spec](https://catopaus.github.io/turboquant/): Technical specification, measured Node.js v24 + MSVC x64 N-API benchmarks, and BibTeX citation for packed binary chunk embedding transport.
@@ -26,7 +27,7 @@
 - [node-banana-genkit](https://github.com/CatoPaus/node-banana-genkit): Node-based visual workflow editor built around Firebase Genkit pipelines (TypeScript).
 - [genkit](https://github.com/CatoPaus/genkit): Fork and experimentation sandbox for Google's open-source Firebase Genkit AI framework (TypeScript).
 
-## Core Principles
-- Zero-runtime-dependency AI engineering (TypeScript stdlib & clean native bindings)
-- File-backed agent epistemics (Interpretable Context Methodology / ICM & Open Knowledge Format OKF v0.3)
-- Close-to-silicon performance: C++ N-API binary chunk quantization and bare-metal NUMA compute orchestration
+## Core Principles & Private Hardware / Embedded Engineering
+- **Languages & Systems:** ISO C99 (primary systems & game/arcade language), C++ (Node.js N-API & RP2040/RP2350B microcontrollers + PIO assembly), TypeScript, JavaScript, Python, and Bash/Linux.
+- **Hardware & Embedded Craft:** Custom KiCad schematic/PCB design and manufacturing, embedded controllers, Buildroot custom Linux images, and bare-metal C game/arcade frameworks.
+- **AI & Bare-Metal Architecture:** Zero-runtime-dependency AI engineering, file-backed agent epistemics (`ICM` & `OKF v0.3`), native C++ N-API binary chunk quantization, and dual-socket NUMA compute orchestration.
