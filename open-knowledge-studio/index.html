@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Knowledge Studio — Standards-Locked AI Research, On-the-Fly MCPs &amp; A2UI v1.0 — Cato Paus Skrede</title>
+  <meta name="description" content="Inside Open Knowledge Studio v2.0 &amp; Antigravity App Plugin by Cato Paus Skrede: ~$1.50 average per full auto run (including 16:9 illustrations and TTS), zero runtime npm deps, 20+ formal ISO/RFC/W3C/OGC standards locked in code, Dual-Axis Open-Data &amp; LiDAR discovery, on-the-fly MCP plugin synthesis, and a &lt;50 ms zero-token Ping-Pong verification loop." />
+  <meta name="author" content="Cato Paus Skrede" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://catopaus.github.io/open-knowledge-studio/" />
+  <link rel="alternate" type="text/plain" title="LLMs Context" href="https://catopaus.github.io/llms.txt" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Cato Paus Skrede" />
+  <meta property="og:title" content="Open Knowledge Studio — Standards-Locked AI Research &amp; On-the-Fly MCP Synthesis" />
+  <meta property="og:description" content="~$1.50 average per full auto run (incl. 16:9 illustrations &amp; TTS). Zero runtime npm deps, 20+ ISO/RFC/W3C/OGC standards in code, on-the-fly MCP synthesis &amp; Antigravity App plugin." />
+  <meta property="og:url" content="https://catopaus.github.io/open-knowledge-studio/" />
+  <meta property="og:image" content="https://catopaus.github.io/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@cato_paus" />
+  <meta name="twitter:creator" content="@cato_paus" />
+  <meta name="twitter:title" content="Open Knowledge Studio — No-Guesswork AI Architecture" />
+  <meta name="twitter:description" content="~$1.50 avg full auto run (incl. art &amp; TTS) · 20+ ISO/RFC/W3C/OGC specs in zero-dep TypeScript · On-the-fly MCP synthesis · Antigravity App plugin." />
+  <meta name="twitter:image" content="https://catopaus.github.io/assets/og-card.png" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://catopaus.github.io/open-knowledge-studio/#article",
+        "headline": "Open Knowledge Studio v2.0 — Standards-Locked AI Research, On-the-Fly MCP Synthesis & Offline A2UI v1.0 Studios",
+        "description": "Architecture deep-dive into Open Knowledge Studio v2.0: uniting Interpretable Context Methodology (ICM), Open Knowledge Format (OKF v0.3), and Agent-to-UI (A2UI v1.0) with 20+ formal ISO, IETF RFC, W3C, IANA, and OGC standards implemented in zero-dependency TypeScript, Dual-Axis Open-Data and airborne LiDAR discovery, on-the-fly MCP server synthesis, Open-TTS auto-discovery, and a <50 ms zero-token human-in-the-loop Ping-Pong verification loop.",
+        "url": "https://catopaus.github.io/open-knowledge-studio/",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "author": {
+          "@type": "Person",
+          "@id": "https://catopaus.github.io/#person",
+          "name": "Cato Paus Skrede",
+          "url": "https://catopaus.github.io/"
+        },
+        "isPartOf": {
+          "@id": "https://catopaus.github.io/#website"
+        },
+        "about": {
+          "@type": "SoftwareSourceCode",
+          "name": "open-knowledge-studio",
+          "codeRepository": "https://github.com/CatoPaus/open-knowledge-studio",
+          "programmingLanguage": "TypeScript",
+          "license": "https://opensource.org/licenses/MIT"
+        },
+        "keywords": [
+          "Open Knowledge Studio",
+          "Interpretable Context Methodology (ICM)",
+          "Open Knowledge Format (OKF v0.3)",
+          "Agent-to-UI (A2UI v1.0)",
+          "On-the-Fly MCP Synthesis",
+          "Model Context Protocol",
+          "Zero-Dependency TypeScript",
+          "STANDARDS_AND_REFERENCES.md",
+          "ISO 32000-1",
+          "RFC 6901 JSON Pointer",
+          "RFC 9110 HTTP Semantics",
+          "OGC WFS 2.0 ISO 19142",
+          "LiDAR DTM DSM Grounding",
+          "Google AI Interactions API",
+          "Gemini 4 Argon",
+          "Google Antigravity App Plugin"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #070b12;
+      --bg-surface: #0b111e;
+      --bg-surface-2: #0f172a;
+      --bg-pill: #0f172a;
+      --border: #1e293b;
+      --grid: rgba(30, 41, 59, 0.55);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent-cyan: #38bdf8;
+      --accent-emerald: #34d399;
+      --accent-violet: #a78bfa;
+      --accent-amber: #f59e0b;
+      --glow-cyan: rgba(56, 189, 248, 0.14);
+      --glow-emerald: rgba(52, 211, 153, 0.12);
+      --mono: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --bg-page: #f8fafc;
+        --bg-surface: #ffffff;
+        --bg-surface-2: #f1f5f9;
+        --bg-pill: #ffffff;
+        --border: #cbd5e1;
+        --grid: rgba(203, 213, 225, 0.55);
+        --text-primary: #0f172a;
+        --text-secondary: #334155;
+        --text-muted: #475569;
+        --text-dim: #64748b;
+        --accent-cyan: #0284c7;
+        --accent-emerald: #059669;
+        --accent-violet: #7c3aed;
+        --accent-amber: #b45309;
+        --glow-cyan: rgba(2, 132, 199, 0.10);
+        --glow-emerald: rgba(5, 150, 105, 0.09);
+      }
+    }
+
+    :root[data-theme="light"] {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-surface-2: #f1f5f9;
+      --bg-pill: #ffffff;
+      --border: #cbd5e1;
+      --grid: rgba(203, 213, 225, 0.55);
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --text-dim: #64748b;
+      --accent-cyan: #0284c7;
+      --accent-emerald: #059669;
+      --accent-violet: #7c3aed;
+      --accent-amber: #b45309;
+      --glow-cyan: rgba(2, 132, 199, 0.10);
+      --glow-emerald: rgba(5, 150, 105, 0.09);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-page);
+      background-image:
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: 28px 28px;
+      color: var(--text-primary);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
+
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 20px; font-family: var(--mono); font-size: 12px;
+      color: var(--text-muted); flex-wrap: wrap;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+    .topbar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .status-dot {
+      width: 8px; height: 8px; border-radius: 999px;
+      background: var(--accent-cyan); box-shadow: 0 0 0 4px var(--glow-cyan);
+    }
+    .nav-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 11px; border-radius: 7px; border: 1px solid var(--border);
+      background: var(--bg-surface); color: var(--text-secondary);
+      font-family: var(--mono); font-size: 11.5px; cursor: pointer;
+    }
+    .nav-btn:hover { border-color: var(--accent-cyan); color: var(--text-primary); }
+
+    .hero {
+      padding: 32px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      background:
+        radial-gradient(circle at 14% 20%, var(--glow-cyan), transparent 52%),
+        radial-gradient(circle at 86% 80%, var(--glow-emerald), transparent 48%),
+        linear-gradient(135deg, var(--bg-surface), var(--bg-surface-2));
+    }
+    .kicker {
+      font-family: var(--mono); font-size: 11px; font-weight: 600;
+      letter-spacing: 1.1px; color: var(--accent-cyan); margin-bottom: 10px;
+    }
+    .hero h1 {
+      margin: 0 0 12px; font-size: clamp(1.75rem, 3.8vw, 2.35rem);
+      font-weight: 800; letter-spacing: -0.025em; line-height: 1.2;
+    }
+    .hero p { margin: 0 0 18px; color: var(--text-secondary); font-size: 1.02rem; max-width: 75ch; }
+
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .cta-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 13px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--bg-pill); color: var(--text-primary);
+      font-family: var(--mono); font-size: 11.5px; font-weight: 600;
+    }
+    .cta-pill:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+
+    .stat-row {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px; margin-top: 22px;
+    }
+    @media (max-width: 760px) {
+      .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero { padding: 24px 20px; }
+    }
+    .stat {
+      padding: 14px 16px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--bg-pill);
+    }
+    .stat-val { font-family: var(--mono); font-size: 1.25rem; font-weight: 800; color: var(--accent-cyan); }
+    .stat-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+
+    .section-title {
+      display: flex; align-items: center; gap: 10px;
+      margin: 38px 0 14px; padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.15rem; font-weight: 700;
+    }
+    .section-num { font-family: var(--mono); font-size: 0.9rem; color: var(--accent-cyan); }
+
+    .panel {
+      padding: 22px 24px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg-surface); margin-bottom: 16px;
+    }
+    .panel p { margin: 0; color: var(--text-secondary); font-size: 0.96rem; }
+    .panel p + p { margin-top: 12px; }
+    .panel a { color: var(--accent-cyan); font-weight: 600; }
+    .panel a:hover { text-decoration: underline; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    @media (max-width: 820px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+
+    .card {
+      padding: 20px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg-surface);
+    }
+    .card h3 {
+      margin: 0 0 8px; font-family: var(--mono); font-size: 0.84rem;
+      letter-spacing: 0.7px; color: var(--accent-cyan);
+    }
+    .card p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); line-height: 1.55; }
+    .card a { color: var(--accent-cyan); font-weight: 600; }
+    .card a:hover { text-decoration: underline; }
+
+    .table-wrap {
+      border-radius: 12px; border: 1px solid var(--border);
+      background: var(--bg-surface); overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    th {
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.6px;
+      color: var(--text-muted); background: var(--bg-surface-2);
+    }
+    code { font-family: var(--mono); font-size: 0.87em; color: var(--accent-emerald); }
+    td a { color: var(--accent-cyan); font-weight: 600; }
+    td a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+      font-family: var(--mono); font-size: 11.5px; color: var(--text-dim);
+    }
+    footer a { color: var(--text-muted); }
+    footer a:hover { color: var(--accent-cyan); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topbar" aria-label="Primary">
+      <div class="topbar-left">
+        <span class="status-dot" aria-hidden="true"></span>
+        <a href="/">← CATOPAUS.GITHUB.IO</a>
+        <span>/ OPEN KNOWLEDGE STUDIO</span>
+      </div>
+      <div class="topbar-actions">
+        <a class="nav-btn" href="https://github.com/CatoPaus/open-knowledge-studio">GitHub Repo</a>
+        <a class="nav-btn" href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/">Live se-NO Demo</a>
+        <a class="nav-btn" href="/">Main Lab</a>
+        <button class="nav-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">Theme: Auto</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="kicker">OPEN-SOURCE ARCHITECTURE // ZERO-DEPENDENCY DETERMINISTIC AI ENGINE (v2.0)</div>
+      <h1>Open Knowledge Studio — No Guessing Game: Standards-Locked Research, On-the-Fly MCPs &amp; Offline A2UI Studios</h1>
+      <p>
+        Give <code>open-knowledge-studio</code> a topic, regulation, or physical site and hit auto: it silently discovers official Open Data APIs, scaffolds reusable zero-dependency <strong>MCP servers on the fly</strong>, verifies every citation and timestamp against <strong>20+ formal ISO, IETF RFC, W3C, IANA &amp; OGC specifications</strong>, lets a human adjudicate conflicts in a <strong>&lt;50 ms zero-token Ping-Pong loop</strong>, and compiles a self-contained offline <strong>A2UI v1.0</strong> studio with grounded illustrations and dual-voice narration.
+      </p>
+      <div class="cta-row">
+        <a class="cta-pill" href="https://github.com/CatoPaus/open-knowledge-studio">Source Code (MIT) ↗</a>
+        <a class="cta-pill" href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/STANDARDS_AND_REFERENCES.md">STANDARDS_AND_REFERENCES.md ↗</a>
+        <a class="cta-pill" href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/">Live Northern Sámi Studio ↗</a>
+        <a class="cta-pill" href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/viz.html">OKF v0.3 Graph Explorer ↗</a>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-val">~$1.50</div>
+          <div class="stat-label">Avg full auto run (incl. art + TTS)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">20+ Specs</div>
+          <div class="stat-label">Formal ISO, RFC, W3C &amp; OGC rules in code</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">&lt; 50 ms</div>
+          <div class="stat-label">Zero-token auto-remediation &amp; Ping-Pong</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">0 deps</div>
+          <div class="stat-label">Runtime npm packages · Antigravity Plugin</div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <h2 class="section-title"><span class="section-num">01 //</span> In Plain English — Why Hitting Auto Isn't a Guessing Game</h2>
+      <div class="panel">
+        <p>
+          Most "deep research" AI tools are probabilistic guesswork: they skim web snippets, lose track of where a number came from, cite broken or outdated PDFs, and dump walls of prose you still have to double-check by hand.
+        </p>
+        <p>
+          <strong>Open Knowledge Studio flips that completely.</strong> Everything that can be verified deterministically is enforced in pure, zero-dependency TypeScript backed by formal international standards—cataloged in <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/STANDARDS_AND_REFERENCES.md"><code>specification/STANDARDS_AND_REFERENCES.md</code> ↗</a>. Dates come out of HTTP headers, PDF 1.7 binary dictionaries, Adobe XMP packets, and Dublin Core metadata; redirects are resolved directly via RFC 9110; CSP-blocked PDFs and broken archive hits are caught automatically; and official registries are queried via synthesized MCP servers rather than fragile scraping. Hitting auto achieves near-100% reliability—at an average cost of just <strong>~$1.50 per complete end-to-end run</strong>, including grounded research, structured synthesis, 16:9 illustrations, and full studio TTS narration—because deterministic code handles every verification step at zero tokens instead of burning retries.
+        </p>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">02 //</span> Autonomous Open-Data Discovery &amp; On-the-Fly MCP Synthesis</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>01 // AXIS 1: NORMATIVE &amp; STATUTORY REGISTRIES</h3>
+          <p>
+            Before Stage 1 spends a single LLM token, silent pre-flight discovery reads target <code>robots.txt</code> files top-to-bottom (catching split bot stanzas), locates official keyless Open Data feeds and OpenAPIs, distinguishes open registries from key-gated search endpoints, and distills primary statutes into provenance-stamped <strong>OKF v0.3</strong> <code>type: Reference</code> files.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>02 // AXIS 2: ENTITY WALK, CADASTRAL &amp; AIRBORNE LiDAR</h3>
+          <p>
+            When a workspace names a specific institution or street address, the engine automatically walks national legal-entity OpenAPIs (<code>sub-unit -&gt; parent unit -&gt; ultimate legal owner</code>), pulls official cadastral parcels (<strong>OGC WFS 2.0 / ISO 19142</strong>), and queries open airborne <strong>LiDAR DTM + DSM</strong> elevation APIs to calculate exact terrain elevation and roof height (<code>DSM - DTM</code>)—with hard privacy and licensing red lines.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>03 // ON-THE-FLY ZERO-DEP MCP PLUGINS</h3>
+          <p>
+            Instead of emitting throwaway scrape scripts, the engine scaffolds reusable, zero-dependency Node.js MCP plugins in <code>.agents/plugins/&lt;registry&gt;-mcp/</code> (<code>plugin.json</code>, <code>mcp_config.json</code>, <code>mcp/index.mjs</code>) supporting both <code>--sync</code> CLI refreshes and dual-framing <strong>JSON-RPC 2.0</strong> (<code>Content-Length</code> + NDJSON) stdio MCP mode—hydrated within a strict 6-file / 36,000-char Layer 2 context budget.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>04 // OPEN-TTS AUTO-DISCOVERY &amp; 1:1 READ-ALONG</h3>
+          <p>
+            When a target BCP-47 language falls outside <code>gemini-3.8-flash-tts</code>'s 250-subtag catalog (such as Northern Sámi <code>se-NO</code>), it probes official university/institutional Open-TTS REST endpoints, runs a 1-sentence WAV check, wires <code>ttsProvider: "http"</code> with zero <code>src/</code> edits, and pairs semantic dual-voice routing with <code>prepareTextForStudioTts()</code> prosody cleanup so audio tracks on-screen text 1:1.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">03 //</span> Standards-Locked Determinism (<code>STANDARDS_AND_REFERENCES.md</code>)</h2>
+      <div class="panel">
+        <p>
+          Rather than bloating prompts with brittle instructions, Open Knowledge Studio enforces <strong>Progressive Disclosure</strong> (<code>STANDARDS_AND_REFERENCES.md</code> is read on demand when extending parsers, never pasted into stage prompts), maintains a strict <strong>Server ↔ Client Mirror Rule</strong> (<code>src/okf/provenance.ts</code> ↔ <code>src/a2ui/client/studio.js</code>, verified by zero-token assertions in <code>self-tests.ts</code>), and locks its 3 upstream open protocols in <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/UPSTREAM_LOCK.json"><code>UPSTREAM_LOCK.json</code> ↗</a> via <code>npm run spec:check</code>.
+        </p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Layer</th>
+              <th>Formal Standards Implemented in <code>src/</code></th>
+              <th>Deterministic Guarantee</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>3 Open Pillars</strong></td>
+              <td><strong>ICM</strong> (arXiv:2603.16021) · <strong>OKF v0.3</strong> · <strong>A2UI v1.0</strong></td>
+              <td>5-layer filesystem-as-state-machine, compounding knowledge bundle with <code>trust_tier</code> provenance, and declarative UI surfaces pinned against live GitHub commits via <code>npm run spec:check</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Date &amp; PDF Forensics</strong></td>
+              <td><code>ISO 8601</code> · <code>RFC 3339</code> · <code>ISO 32000-1 §7.9.4</code> · <code>ISO 16684-1</code> (XMP) · <code>ISO 15836</code> (Dublin Core) · <code>W3C JSON-LD 1.1</code> / <code>Schema.org</code> / <code>OpenGraph</code></td>
+              <td>Extracts exact document modification timestamps directly from HTTP <code>Range</code> head/tail probes of PDF <code>/Info</code> dictionaries, embedded Adobe XMP packets, and HTML metadata—never guessing publication dates.</td>
+            </tr>
+            <tr>
+              <td><strong>Web, CSP &amp; Geospatial</strong></td>
+              <td><code>RFC 9110</code> · <code>RFC 3986</code> · <code>W3C CSP3</code> · <code>IANA</code> / <code>RFC 6838</code> / <code>RFC 6839</code> · <code>OGC WFS 2.0 (ISO 19142)</code> · <code>ISO 19168-1</code></td>
+              <td>Manual <code>302 Location</code> redirect resolution (~0.5 s), <code>object-src 'none'</code> PDF viewer block detection, structured <code>+json</code>/<code>+xml</code> MIME badges (GeoJSON, GML, HAL, Atom), and geospatial host normalization.</td>
+            </tr>
+            <tr>
+              <td><strong>Algorithmic Provenance</strong></td>
+              <td>12 standards prefixes (<code>ISO</code>, <code>IEC</code>, <code>IEEE</code>, <code>ANSI</code>, <code>ASTM</code>, <code>NIST</code>, <code>EN</code>, <code>BS</code>, <code>DIN</code>, <code>NS</code>, <code>RFC</code>, <code>CVE</code>) · <code>arXiv</code> · public-sector umbrella portals</td>
+              <td>100% algorithmic agency initialism &amp; DNS token matching plus exemption for legitimate multi-agency portals (<code>.gov</code>, <code>europa.eu</code>, <code>un.org</code>, <code>bund.de</code>, <code>regjeringen.no</code>, etc.) mirrored identically across Node CLI and live browser curation.</td>
+            </tr>
+            <tr>
+              <td><strong>Contracts &amp; Text Safety</strong></td>
+              <td><code>YAML 1.2</code> · <code>JSON Schema 2020-12</code> · <code>RFC 6901</code> JSON Pointer · <code>RFC 3629</code> UTF-8 · <code>Unicode UAX #15</code> · <code>JSONL</code> &amp; <code>JSON-RPC 2.0</code> · <code>WHATWG SSE</code></td>
+              <td>Rejects duplicate YAML keys, enforces strict Stage 2 JSON Schemas, snaps multi-byte UTF-8 continuation bytes (<code>10xxxxxx</code>) cleanly for <code>groundingSupports</code>, and drives reactive <code>@path</code> A2UI bindings over native <code>fetch</code> SSE.</td>
+            </tr>
+            <tr>
+              <td><strong>Audio, Locale &amp; Media</strong></td>
+              <td><code>BCP 47 / RFC 5646</code> · <code>ISO 4217</code> · <code>ISO 16290</code> (TRL) · <code>RIFF / WAVE (LPCM)</code> · binary magic-byte sniffing · <code>WAI-ARIA 1.2</code> &amp; <code>SVG 1.1</code></td>
+              <td>44-byte PCM16 WAV headers, 5-tap binomial FIR (<code>[1,4,6,4,1]/16</code>) resampler, lossless 24 kHz WAV HTML inlining, binary MIME verification (JPEG/PNG/WebP/WAV/Ogg/MP3), and 100% offline SVG graph fallbacks.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">04 //</span> The 4-Stage Pipeline &amp; &lt;50 ms Ping-Pong Intermission</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Phase</th>
+              <th>Engine / Model</th>
+              <th>What Happens on Disk</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Pre-Flight (~3 s · 0 tokens)</strong></td>
+              <td>Dual-Axis Discovery + Synthesized MCPs</td>
+              <td>Audits <code>robots.txt</code>, queries statutory/entity/cadastral/LiDAR Open Data APIs via scaffolded zero-dep MCP plugins, and hydrates OKF v0.3 Layer 2 <code>references/*.md</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Stage 1 — Grounded Research</strong></td>
+              <td><code>gemini-4-argon</code> (<code>HIGH</code> thinking + Google Search)</td>
+              <td>Streams SSE thoughts &amp; findings, resolves grounding redirects, runs <code>&lt;50 ms</code> zero-token <code>machine-confirmed</code> auto-remediation (fixing broken links &amp; CSP-blocked PDFs), and writes <code>research_summary.md</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Human Intermission (&lt;50 ms · 0 tokens)</strong></td>
+              <td><code>a2ui_studio.html</code> + <code>cli:ping-pong</code></td>
+              <td>Reviewer inspects inline citations &amp; Section 6 conflict cards in the browser and clicks <strong>Approve &amp; Send to AGY</strong>—waking the agent via loopback to stamp <code>x-adjudications</code> and <code>trust_tier: human-reviewed</code> at zero token cost.</td>
+            </tr>
+            <tr>
+              <td><strong>Stage 2 — Sealed Synthesis</strong></td>
+              <td><code>gemini-4-argon</code> (<code>MEDIUM</code> · zero web access)</td>
+              <td>Executes inside a sealed zero-web sandbox against verified OKF artifacts only, compiling strict <code>JSON Schema 2020-12</code> modules, scenarios, quizzes, checklists, and validated <code>[^id]</code> inline source chips.</td>
+            </tr>
+            <tr>
+              <td><strong>Stage 3 — Grounded Visuals</strong></td>
+              <td><code>gemini-nano-banana-2.1</code></td>
+              <td>Renders text-free 16:9 editorial illustrations grounded in verified Axis 2 site topography (<code>DTM</code> elevation, <code>DSM - DTM</code> building scale) and authentic regional context.</td>
+            </tr>
+            <tr>
+              <td><strong>Stage 4 — Studio Narration</strong></td>
+              <td><code>gemini-3.8-flash-tts</code> or Open-TTS HTTP</td>
+              <td>Runs semantic dual-voice narration with Voice Lock or auto-discovered institutional Open-TTS, <code>prepareTextForStudioTts()</code> prosody normalization, and lossless deduplicated WAV embedding.</td>
+            </tr>
+            <tr>
+              <td><strong>Single-File Offline Studio</strong></td>
+              <td><code>a2ui.html</code> + <code>viz.html</code></td>
+              <td>Compiles the entire interactive studio (carousel, synchronized 1:1 read-along audio, clickable source drawers, quiz, scenarios, Cytoscape/SVG knowledge graph) into portable HTML with zero-CDN offline fallbacks.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">05 //</span> Zero-Bloat Runtime, Live Showcase &amp; Dual-Mode Plugin</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>ZERO-NODE_MODULES RUNTIME</h3>
+          <p>Runs natively on <strong>Node.js v22.15+ / v24+</strong> via <code>bin/oks.mjs</code> using native TypeScript type-stripping, <code>node:module</code> <code>registerHooks</code>, and built-in <code>fetch</code>—zero runtime npm packages to install or break.</p>
+        </div>
+        <div class="card">
+          <h3>LIVE se-NO PROOF POINT</h3>
+          <p>See a real compiled output in <a href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/">Buollinvárjalus mánáidgárddiin ↗</a>: 16 verified Lovdata/DSB/TEK17 sources, an interactive <a href="https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/viz.html">OKF v0.3 graph ↗</a>, and 13 min of dual-voice UiT Divvun Northern Sámi Neural TTS.</p>
+        </div>
+        <div class="card">
+          <h3>ANTIGRAVITY APP PLUGIN</h3>
+          <p>Ships as a native <strong>Google Antigravity App plugin</strong> (<code>.antigravity-plugin/</code>, alongside <code>.claude-plugin/</code> &amp; <code>.codex-plugin/</code>) bundling its zero-dep <code>oks-mcp.mjs</code> stdio MCP server, skills, rules, and lifecycle hooks.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <span>EOF // Cato Paus Skrede · Open Knowledge Studio v2.0 Architecture</span>
+      <span>
+        <a href="/">Home</a> ·
+        <a href="/turboquant/">TurboQuant RFC</a> ·
+        <a href="/strudel-studio/">Strudel Studio</a> ·
+        <a href="/appliance-os/">Appliance OS</a> ·
+        <a href="/llms.txt">llms.txt</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('theme-toggle');
+      const root = document.documentElement;
+      const order = ['auto', 'dark', 'light'];
+      let idx = 0;
+
+      function apply(mode) {
+        if (mode === 'auto') {
+          root.removeAttribute('data-theme');
+          btn.textContent = 'Theme: Auto';
+        } else {
+          root.setAttribute('data-theme', mode);
+          btn.textContent = 'Theme: ' + mode.charAt(0).toUpperCase() + mode.slice(1);
+        }
+      }
+
+      const saved = localStorage.getItem('theme');
+      if (saved && order.includes(saved)) {
+        idx = order.indexOf(saved);
+        apply(saved);
+      }
+
+      btn.addEventListener('click', function () {
+        idx = (idx + 1) % order.length;
+        const mode = order[idx];
+        localStorage.setItem('theme', mode);
+        apply(mode);
+      });
+    })();
+  </script>
+</body>
+</html>
