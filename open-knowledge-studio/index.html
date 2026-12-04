@@ -72,7 +72,11 @@
           "LiDAR DTM DSM Grounding",
           "Google AI Interactions API",
           "Gemini 4 Argon",
-          "Google Antigravity App Plugin"
+          "Google Antigravity App Plugin",
+          "System 1 Decision Models",
+          "gemini-decision-1",
+          "Cloudflare Clef",
+          "OpenAI Decisions API"
         ]
       }
     ]
@@ -418,7 +422,12 @@
         </table>
       </div>
 
-      <h2 class="section-title"><span class="section-num">04 //</span> The 4-Stage Pipeline &amp; &lt;50 ms Ping-Pong Intermission</h2>
+      <h2 class="section-title"><span class="section-num">04 //</span> Zero-SDK Interactions API Pipeline &amp; &lt;50 ms Ping-Pong</h2>
+      <div class="panel">
+        <p>
+          <strong>Direct Wire Client — No SDK Overhead:</strong> As soon as a Gemini key is detected (<code>GEMINI_API_KEY</code>, <code>GOOGLE_API_KEY</code>, or <code>GOOGLE_GENAI_API_KEY</code> in env or UTF-8/UTF-16LE <code>.env.local</code>), every stage talks straight to the <a href="https://aistudio.google.com/docs/interactions-overview#sdk"><strong>Google AI Interactions API</strong> (<code>POST /v1beta/interactions</code>, <code>Api-Revision: 2026-05-20</code>) ↗</a> over Node's built-in <code>fetch</code> and <code>TextDecoderStream</code> SSE parser—zero <code>@google/genai</code> SDK package or <code>node_modules</code> required. Text streaming, Google Search grounding, strict JSON Schemas, 16:9 image generation, and studio TTS all run through one unified endpoint.
+        </p>
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -468,7 +477,43 @@
         </table>
       </div>
 
-      <h2 class="section-title"><span class="section-num">05 //</span> Zero-Bloat Runtime, Live Showcase &amp; Dual-Mode Plugin</h2>
+      <h2 class="section-title"><span class="section-num">05 //</span> Next Milestone — System 1 (Decision Models) vs. System 2 (Generative)</h2>
+      <div class="panel">
+        <p>
+          <strong>Planned Architecture Upgrade:</strong> Split <strong>System 1</strong> (non-generative Decision models returning calibrated probabilities in a single <code>~50–250 ms</code> forward pass at <strong>0 output tokens</strong>, billed only on input tokens) cleanly from <strong>System 2</strong> (generative reasoning &amp; grounding on <code>gemini-4-argon</code>). Models like <code>gemini-decision-1</code> (<code>POST /v1beta/decisions</code>), TypeSafe Jev / Cloudflare Clef (<code>POST /v1/systemone</code>), and OpenAI's Decisions API (<code>gpt-6-luna</code> on <code>POST /v1/decisions</code>) don't write prose—instead, they replace OKS's slowest, most fragile heuristic and JSON-classification seams in one batched pass:
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>01 // STAGE 4 SEMANTIC VOICE DIRECTOR</h3>
+          <p>
+            Replaces <code>gemini-4-argon (LOW)</code> JSON generation + regex fallback in <code>stages-multimodal.ts</code> with one batched <code>choice</code> call (<code>{ primary, secondary }</code>)—classifying every speech block in <code>~150 ms</code> at 0 output tokens with calibrated confidence and zero JSON parse failures.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>02 // PRE-INTERMISSION OKF AUDIT &amp; CLAIM MATCHING</h3>
+          <p>
+            Replaces URL/title regexes and IDF token overlap in <code>provenance.ts</code> with one batched pass evaluating all <code>(claim, source)</code> pairs simultaneously—<code>noul</code>/predicate checks for superseded archive vs. active rule, authority-tier <code>score</code>, and <code>choice</code> for replacement sources or <code>--add-source</code> target lines.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>03 // STAGE 3 / STAGE 4 MULTIMODAL QA GATE</h3>
+          <p>
+            Because <code>gemini-decision-1</code>, <code>gpt-6-luna</code>, and Cloudflare Clef accept images natively (and Google accepts audio), Stage 3 runs a <code>~150 ms</code> <code>noul</code> gate (<code>contains_embedded_text_or_garbled_labels &gt; 0.75 -&gt; auto-regenerate slot</code>) before a generated illustration is ever written to disk.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>04 // LOCALE, REGISTER &amp; MODE ROUTING</h3>
+          <p>
+            Replaces closed-class word-counting heuristics in <code>locale.ts</code> and <code>normalize.ts</code> with a single fast <code>choice</code> pass determining canonical <code>bcp47</code> locale, course vs. analytical deliverable mode, and optimal voice archetype pairing.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="section-title"><span class="section-num">06 //</span> Zero-Bloat Runtime, Live Showcase &amp; Antigravity Plugin</h2>
       <div class="grid-3">
         <div class="card">
           <h3>ZERO-NODE_MODULES RUNTIME</h3>
