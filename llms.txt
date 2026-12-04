@@ -8,6 +8,7 @@
 - Canonical Website: https://catopaus.github.io/
 - GitHub: https://github.com/CatoPaus
 - X (Twitter): https://x.com/cato_paus
+- LinkedIn: https://www.linkedin.com/in/cato-paus-skrede-17805a3/
 
 ## Flagship Repositories & Research Notes
 - [open-knowledge-studio](https://github.com/CatoPaus/open-knowledge-studio) (v2.0 · [Architecture Deep-Dive](https://catopaus.github.io/open-knowledge-studio/)): Zero-dependency deterministic AI research engine and native **Google Antigravity App plugin** (`.antigravity-plugin/`, `.claude-plugin/`, `.codex-plugin/` + `oks-mcp.mjs`). Averages **~$1.50 per complete auto run (including 16:9 illustrations & studio TTS)** while enforcing 20+ formal ISO, IETF RFC, W3C, IANA & OGC standards in code (`specification/STANDARDS_AND_REFERENCES.md`) + `npm run spec:check` against `UPSTREAM_LOCK.json`, silently discovering Dual-Axis Open Data & airborne LiDAR `DTM`/`DSM` elevation, scaffolding reusable zero-dep Node.js MCP servers on the fly, auto-discovering institutional Open-TTS for minority languages, running a `<50 ms` zero-token human Ping-Pong verification loop, and compiling offline `A2UI v1.0` studios + compounding `OKF v0.3` knowledge graphs (`ICM` + Gemini 4 Argon) where follow-up modules automatically reuse all verified Run 1 data and append only missing deltas into the bundle.
