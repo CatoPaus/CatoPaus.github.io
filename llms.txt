@@ -25,7 +25,6 @@
 ## Sidecar Utilities
 - [antigravity.google](https://github.com/CatoPaus/antigravity.google): Portable version checker and automated updater (`v2.3.10`) for the Google Antigravity 2.0 suite on Ubuntu and Debian with `--gpu on|off|status` toggle (Shell).
 - [unifi-google-nest-hub](https://github.com/CatoPaus/unifi-google-nest-hub): Self-hosted WebRTC bridge for streaming UniFi Protect security cameras onto Google Nest Hub displays with sub-second latency.
-- [node-banana-genkit](https://github.com/CatoPaus/node-banana-genkit): Node-based visual workflow editor built around Firebase Genkit pipelines (TypeScript).
 - [genkit](https://github.com/CatoPaus/genkit): Fork and experimentation sandbox for Google's open-source Firebase Genkit AI framework (TypeScript).
 
 ## Core Principles & Private Hardware / Embedded Engineering
