@@ -22,8 +22,7 @@
 - [Strudel Studio Architecture](https://catopaus.github.io/strudel-studio/): Deep-dive overview of the private Strudel Studio multimodal music AI workbench and selective lossless publishing pipeline to `CatoPaus/strudel-projects` and `strudel.cc`.
 - [TurboQuant Binary Chunk Spec](https://catopaus.github.io/turboquant/): Technical specification, measured Node.js v24 + MSVC x64 N-API benchmarks, and BibTeX citation for packed binary chunk embedding transport.
 
-## Community Resources & Sidecar Utilities
-- [Buollinvárjalus mánáidgárddiin (se-NO)](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/) ([Knowledge Graph](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/viz.html) · [GitHub Repo](https://github.com/CatoPaus/Buollinvarjalus-manaidgarddiin)): Northern Sámi (`se-NO`) kindergarten fire-safety resource maintained for the Sámi community.
+## Sidecar Utilities
 - [antigravity.google](https://github.com/CatoPaus/antigravity.google): Portable version checker and automated updater (`v2.3.10`) for the Google Antigravity 2.0 suite on Ubuntu and Debian with `--gpu on|off|status` toggle (Shell).
 - [unifi-google-nest-hub](https://github.com/CatoPaus/unifi-google-nest-hub): Self-hosted WebRTC bridge for streaming UniFi Protect security cameras onto Google Nest Hub displays with sub-second latency.
 - [node-banana-genkit](https://github.com/CatoPaus/node-banana-genkit): Node-based visual workflow editor built around Firebase Genkit pipelines (TypeScript).
