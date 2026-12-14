@@ -39,7 +39,7 @@
         "description": "Architecture deep-dive into Open Knowledge Studio v2.0: uniting Interpretable Context Methodology (ICM), Open Knowledge Format (OKF v0.3), and Agent-to-UI (A2UI v1.0 + A2UI MCP Extension v1.0 a2ui:// resources) on direct zero-SDK /v1beta/interactions and /v1beta/decisions wire clients with 7 live 0-output-token System-1 Decision gates (gemini-decision-1, TypeSafe Jev / Cloudflare Clef, OpenAI Decisions) across the Gemini 4 Trio, 25+ formal ISO/RFC/W3C/CLDR/OGC standards (including SSML 1.1, PLS 1.0, ISO 80000-1, RFC 5322, and FIPS 180-4 SHA-256 live drift auditing), Dual-Axis Open-Data & LiDAR discovery, on-the-fly MCP plugins, Turn-2 system_input gap resolution, zero-token ICM/drift/inventory CLI & MCP tools, 282 self-tests, and CFF v1.2.0 citation metadata.",
         "url": "https://catopaus.github.io/open-knowledge-studio/",
         "datePublished": "2026-12-04",
-        "dateModified": "2026-12-10",
+        "dateModified": "2026-12-14",
         "author": {
           "@type": "Person",
           "@id": "https://catopaus.github.io/#person",
@@ -319,7 +319,7 @@
       <div class="kicker">OPEN-SOURCE ARCHITECTURE // ZERO-DEPENDENCY SYSTEM-1/2 AI ENGINE (v2.0)</div>
       <h1>Open Knowledge Studio — No Guessing Game: 25+ Locked Standards, System-1 Decisions &amp; A2UI MCP v1.0</h1>
       <p>
-        Give <code>open-knowledge-studio</code> a topic, regulation, or physical site and hit auto: it discovers official Open Data &amp; airborne LiDAR, scaffolds reusable zero-dependency <strong>MCP servers on the fly</strong>, routes every stage across the <strong>Gemini 4 Trio (<code>hydrogen</code> · <code>neon</code> · <code>carbon</code>)</strong> via <strong>7 live 0-output-token System-1 Decision gates (<code>gemini-decision-1</code>)</strong>, enforces <strong>25+ formal ISO/RFC/W3C/CLDR/OGC specs</strong> (including a standards-based pre-synthesis TTS compiler and FIPS 180-4 live source-drift auditor), closes public gaps in a cache-preserving Turn-2 <code>system_input</code> pass, and compiles offline <strong>A2UI v1.0</strong> studios plus native <strong>A2UI MCP Extension v1.0 (<code>a2ui://</code>)</strong> resources.
+        Give <code>open-knowledge-studio</code> a topic, regulation, or physical site and hit <strong>AUTO</strong>: running natively on the <a href="https://aistudio.google.com/docs/interactions-overview#sdk" style="color: var(--accent-cyan); font-weight: 600;"><strong>Google AI Interactions API</strong></a> (<code>/v1beta/interactions</code>) and <strong>Decisions API</strong> (<code>/v1beta/decisions</code>) with zero SDKs, it discovers official Open Data &amp; airborne LiDAR, scaffolds reusable zero-dependency <strong>MCP servers on the fly</strong>, routes across the <strong>Gemini 4 Trio (<code>hydrogen</code> · <code>neon</code> · <code>carbon</code>)</strong> via <strong>7 live 0-output-token System-1 gates</strong>, enforces <strong>25+ formal ISO/RFC/W3C/CLDR/OGC specs</strong>, and compiles a <strong>&lt;15 MB</strong> (<code>--compact-media</code>) offline <strong>A2UI v1.0</strong> studio with a zero-dep PDF verification reader, <code>gemini-nano-banana-3</code> art, dual-voice TTS, and native <strong>A2UI MCP v1.0 (<code>a2ui://</code>)</strong> resources.
       </p>
       <div class="cta-row">
         <a class="cta-pill" href="https://github.com/CatoPaus/open-knowledge-studio">Source Code (MIT) ↗</a>
@@ -478,14 +478,14 @@
         <div class="card">
           <h3>05 // STAGE 3 VISUAL SCRIBBLE QA</h3>
           <p>
-            Native multimodal image inspection (<code>03_visuals_qa_*</code>) checks every <code>gemini-nano-banana-2.1</code> illustration for leaked embedded text or pseudo-text scribbles (<code>&gt;= 0.65</code>) and auto-regenerates failing slots automatically.
+            Native multimodal image inspection (<code>03_visuals_qa_*</code>) checks every <code>gemini-nano-banana-3</code> illustration for leaked embedded text or pseudo-text scribbles (<code>&gt;= 0.65</code>) and auto-regenerates failing slots automatically.
           </p>
         </div>
 
         <div class="card">
-          <h3>06 &amp; 07 // VOICE LOCK &amp; DIRECTOR</h3>
+          <h3>06 &amp; 07 // VOICE LOCK, PCM GATE &amp; DIRECTOR</h3>
           <p>
-            <code>04_audio_voice_lock_qa</code> audits non-English <code>/v1beta/voices</code> preview WAVs (auto-deleting &amp; retrying if English leaks), while <code>04_audio_voice_director</code> routes every speech block to <code>primary</code> vs. <code>secondary</code> speaker in ~150 ms at 0 output tokens.
+            3-stage Voice-Lock lexical QA (<code>04_audio_voice_lock_qa</code>) + a <code>0</code>-token PCM EOF cutoff gate &amp; cosine tail taper guard every WAV, while <code>04_audio_voice_director</code> assigns <code>primary</code> vs. <code>secondary</code> speaker in ~150 ms at 0 output tokens.
           </p>
         </div>
       </div>
@@ -520,9 +520,9 @@
               <td>Streams SSE thoughts &amp; findings, resolves grounding redirects, runs full-batch <code>gemini-decision-1</code> provenance + gap-solvability scoring, closes public gaps in Turn-2 <code>system_input</code>, synthesizes non-English <code>_config/locale.json</code> via <code>gemini-4-hydrogen</code>, and writes <code>research_summary.md</code> + <code>decision_trace.json</code>.</td>
             </tr>
             <tr>
-              <td><strong>Human Intermission (&lt;50 ms · 0 tokens)</strong></td>
-              <td><code>a2ui_studio.html</code> + <code>cli:ping-pong</code></td>
-              <td>Reviewer inspects inline citations, 1-click conflict cards, and collapsed internal <code>Check later</code> items, then clicks <strong>Approve &amp; Send to AGY</strong>—waking the agent via loopback to stamp <code>x-adjudications</code> and <code>trust_tier: human-reviewed</code> at zero token cost.</td>
+              <td><strong>Human Intermission or Unattended AUTO</strong></td>
+              <td><code>a2ui_studio.html</code> + <code>cli:ping-pong</code> (or delegated <code>--by "human:..."</code>)</td>
+              <td>Reviewer inspects inline citations, zero-dep sandbox-safe PDF verification previews (<code>pdf_previews.json</code>), and 1-click conflict cards—clicking <strong>Approve &amp; Send to AGY</strong> (<code>&lt;50 ms</code>, <code>0</code> tokens)—or delegates unattended <strong>AUTO</strong> verification after full automated source audit &amp; remediation.</td>
             </tr>
             <tr>
               <td><strong>Stage 2 — Sealed Synthesis</strong></td>
@@ -531,23 +531,23 @@
             </tr>
             <tr>
               <td><strong>Stage 3 — QA-Gated Visuals</strong></td>
-              <td><code>gemini-nano-banana-2.1</code> + <code>gemini-decision-1</code> Visual QA</td>
+              <td><code>gemini-nano-banana-3</code> + <code>gemini-decision-1</code> Visual QA</td>
               <td>Renders text-free 16:9 editorial illustrations grounded in verified Axis 2 site topography (<code>DTM</code> elevation, <code>DSM - DTM</code> building scale) and auto-regenerates any slot flagged by System-1 scribble QA (<code>&gt;= 0.65</code>).</td>
             </tr>
             <tr>
               <td><strong>Stage 4 — Studio Narration</strong></td>
               <td><code>gemini-3.8-flash-tts</code> + <code>/v1beta/voices</code> or Open-TTS HTTP</td>
-              <td>Compiles numbers/units/emails via W3C SSML 1.1 &amp; PLS 1.0, verifies non-English Voice Locks via <code>04_audio_voice_lock_qa</code>, runs <code>gemini-decision-1</code> dual-voice routing (or auto-discovered Open-TTS), and embeds lossless deduplicated WAV audio.</td>
+              <td>Compiles numbers/units/emails via W3C SSML 1.1 &amp; PLS 1.0, verifies non-English Voice Locks via 3-stage lexical QA + 0-token PCM EOF cutoff gate &amp; cosine tail taper, runs <code>gemini-decision-1</code> dual-voice routing (or auto-discovered Open-TTS), and packs audio cleanly under <code>--compact-media</code>.</td>
             </tr>
             <tr>
-              <td><strong>Single-File Offline Studio</strong></td>
-              <td><code>a2ui.html</code> + <code>viz.html</code></td>
-              <td>Compiles the entire interactive studio (carousel, synchronized 1:1 read-along audio, clickable source drawers, quiz, scenarios, Cytoscape/SVG knowledge graph) into portable HTML with zero-CDN offline fallbacks.</td>
+              <td><strong>Compact Offline Studio (&lt;15 MB)</strong></td>
+              <td><code>a2ui.html</code> (<code>--compact-media</code>) + <code>viz.html</code></td>
+              <td>Compiles the entire interactive studio (carousel, synchronized 1:1 read-along audio, clickable source drawers, zero-dep PDF Source Verification Reader, quiz, scenarios, Cytoscape/SVG knowledge graph) into portable <code>&lt;15 MB</code> HTML (Googlebot-indexable!) with zero-CDN offline fallbacks.</td>
             </tr>
             <tr>
-              <td><strong>Compounding Follow-Up Modules</strong></td>
+              <td><strong>Clone &amp; Extend (Top-Bar Run Switcher)</strong></td>
               <td><code>workspace/bundle/</code> (OKF v0.3 delta sync)</td>
-              <td>After Run 1 completes, adding new modules automatically reuses all verified statutes, entity/LiDAR references, and human-reviewed concepts already on disk—researching and <strong>appending only the missing delta</strong> into the live knowledge graph instead of starting from scratch.</td>
+              <td>Anyone can clone a published project, explore its verified context, and add new runs/modules—every new run automatically appears in the <strong>top-bar dropdown switcher</strong> inside the Studio, reusing all verified statutes, entity/LiDAR references, and concepts already on disk so follow-up runs build <strong>faster and burn far fewer tokens</strong> (appending only missing deltas).</td>
             </tr>
           </tbody>
         </table>
@@ -576,8 +576,8 @@
           <p>Runs natively on <strong>Node.js v22.15+ / v24+</strong> via <code>bin/oks.mjs</code> using native TypeScript type-stripping, <code>node:module</code> <code>registerHooks</code>, and built-in <code>fetch</code>—backed by <strong>282/282</strong> zero-token self-tests (<code>--test</code>).</p>
         </div>
         <div class="card">
-          <h3>UPSTREAM TEMPLATE WORKFLOW</h3>
-          <p>Clone into any domain-named folder and <code>.agents/hooks.json</code> auto-steers setup at <code>SessionStart</code>—pulling future engine upgrades cleanly via <code>git checkout upstream/main -- bin/ src/ specification/</code> without touching your domain bundle.</p>
+          <h3>FOLDER-NAME STEERING · HUMAN OR AUTO</h3>
+          <p>Name the cloned folder after your topic/site—<code>SessionStart</code> reads the folder name to auto-steer domain &amp; Open-Data discovery. Say <strong>"let's start"</strong> / <strong>"La oss starte"</strong> for guided human control, or fire one-prompt <strong>AUTO</strong> (<code>--compact-media</code> &lt;15 MB). Follow-up runs join the Studio's <strong>top-bar dropdown</strong> and reuse verified knowledge on disk.</p>
         </div>
         <div class="card">
           <h3>ANTIGRAVITY PLUGIN + A2UI MCP</h3>
