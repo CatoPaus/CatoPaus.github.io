@@ -31,6 +31,54 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://catopaus.github.io/eu-ai-act-oss-guide/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catopaus.github.io/eu-ai-act-oss-guide/viz.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catopaus.github.io/yosemite-valley-safety/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catopaus.github.io/yosemite-valley-safety/viz.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catopaus.github.io/bryggen-bergen-kulturminne/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catopaus.github.io/bryggen-bergen-kulturminne/viz.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catopaus.github.io/northern-lights-co2-terminal-oygarden/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catopaus.github.io/northern-lights-co2-terminal-oygarden/viz.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://catopaus.github.io/llms.txt</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
