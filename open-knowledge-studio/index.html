@@ -39,7 +39,7 @@
         "description": "Architecture deep-dive and live 2x2 showcase quartet for Open Knowledge Studio v2.0: uniting Interpretable Context Methodology (ICM), Open Knowledge Format (OKF v0.3), and Agent-to-UI (A2UI v1.0 + A2UI MCP Extension v1.0 a2ui:// resources) on direct zero-SDK /v1beta/interactions and /v1beta/decisions wire clients with 7 live 0-output-token System-1 Decision gates across the Gemini 4 Trio, 26+ formal ISO/RFC/W3C/CLDR/OGC standards (including zero-dep ISO 32000-1 PDF source extraction & inline verification reader, SSML 1.1, PLS 1.0, and FIPS 180-4 SHA-256 live drift auditing), standalone WebP + inline MP3 --compact-media builds, interactive FlowDiagram ASTs, Dual-Axis Open-Data & LiDAR discovery, on-the-fly MCP plugins, 309 self-tests, and CFF v1.2.0 citation metadata.",
         "url": "https://catopaus.github.io/open-knowledge-studio/",
         "datePublished": "2026-12-04",
-        "dateModified": "2026-12-14",
+        "dateModified": "2026-12-15",
         "author": {
           "@type": "Person",
           "@id": "https://catopaus.github.io/#person",
@@ -279,14 +279,14 @@
       font-family: var(--mono); font-size: 10.5px; color: var(--text-muted);
     }
     .demo-links {
-      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding-top: 12px;
+      display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; padding-top: 12px;
       border-top: 1px solid var(--border);
     }
     .demo-btn {
-      display: inline-flex; align-items: center; gap: 5px;
-      padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border);
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border);
       background: var(--bg-surface-2); color: var(--text-primary);
-      font-family: var(--mono); font-size: 11px; font-weight: 600;
+      font-family: var(--mono); font-size: 10.5px; font-weight: 600;
     }
     .demo-btn.studio { border-color: var(--accent-cyan); color: var(--accent-cyan); }
     .demo-btn:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); text-decoration: none; }
@@ -393,7 +393,7 @@
       <h2 class="section-title" id="live-showcases"><span class="section-num">02 //</span> Live 2×2 Showcase Quartet — Compiled End-to-End with OKS v2.0</h2>
       <div class="panel">
         <p>
-          Four real, self-contained <code>--compact-media</code> studios deployed via zero-duplicate GitHub Actions Pages (<code>7–11 MiB</code> uncompressed · <code>4.8–7.6 MB</code> gzip) — <strong>199 verified OKF nodes</strong>, <strong>21 <code>gemini-nano-banana-3</code> WebP illustrations</strong>, <strong>57.5 minutes</strong> of studio MP3 narration, interactive <code>FlowDiagram</code> ASTs, and the zero-dep <strong>ISO 32000-1 PDF Verification Reader</strong>. Clone any repo below to explore its context or add new runs to the Studio's top-bar dropdown!
+          Four real, self-contained <code>--compact-media</code> studios deployed via the upstream template's built-in <strong>1-click GitHub Pages workflow</strong> (<code>.github/workflows/pages.yml</code> with a <code>check-bundle</code> guard — skips cleanly on fresh template clones, then auto-deploys <code>/</code>, <code>/viz.html</code>, and <code>/bundle/*</code> with zero duplicate MB in Git once a run is pushed and <code>Pages → Source: GitHub Actions</code> is enabled). Together they deliver <strong>199 verified OKF nodes</strong>, <strong>21 <code>gemini-nano-banana-3</code> WebP illustrations</strong>, <strong>57.5 minutes</strong> of MP3 narration, interactive <code>FlowDiagram</code> ASTs, the zero-dep <strong>ISO 32000-1 PDF Verification Reader</strong>, and lightweight plain-text <strong>OKF v0.3 Markdown endpoints</strong> (<code>/bundle/research/*.md</code> + <code>/bundle/index.md</code>, ~20 KB gzip) so AI crawlers &amp; LLM grounders read full YAML provenance without parsing 7–11 MiB media HTML.
         </p>
       </div>
       <div class="grid-2">
@@ -411,8 +411,9 @@
             </div>
           </div>
           <div class="demo-links">
-            <a class="demo-btn studio" href="https://catopaus.github.io/eu-ai-act-oss-guide/">Open Live Studio ↗</a>
+            <a class="demo-btn studio" href="https://catopaus.github.io/eu-ai-act-oss-guide/">Live Studio ↗</a>
             <a class="demo-btn" href="https://catopaus.github.io/eu-ai-act-oss-guide/viz.html">OKF Graph ↗</a>
+            <a class="demo-btn" href="https://catopaus.github.io/eu-ai-act-oss-guide/bundle/research/eu-ai-act-open-source-software-oss-and-open.md">OKF .md ↗</a>
             <a class="demo-btn" href="https://github.com/CatoPaus/eu-ai-act-oss-guide">Repo ↗</a>
           </div>
         </div>
@@ -431,8 +432,9 @@
             </div>
           </div>
           <div class="demo-links">
-            <a class="demo-btn studio" href="https://catopaus.github.io/yosemite-valley-safety/">Open Live Studio ↗</a>
+            <a class="demo-btn studio" href="https://catopaus.github.io/yosemite-valley-safety/">Live Studio ↗</a>
             <a class="demo-btn" href="https://catopaus.github.io/yosemite-valley-safety/viz.html">OKF Graph ↗</a>
+            <a class="demo-btn" href="https://catopaus.github.io/yosemite-valley-safety/bundle/research/yosemite-valley-visitor-and-backcountry-safety.md">OKF .md ↗</a>
             <a class="demo-btn" href="https://github.com/CatoPaus/yosemite-valley-safety">Repo ↗</a>
           </div>
         </div>
@@ -451,8 +453,9 @@
             </div>
           </div>
           <div class="demo-links">
-            <a class="demo-btn studio" href="https://catopaus.github.io/bryggen-bergen-kulturminne/">Open Live Studio ↗</a>
+            <a class="demo-btn studio" href="https://catopaus.github.io/bryggen-bergen-kulturminne/">Live Studio ↗</a>
             <a class="demo-btn" href="https://catopaus.github.io/bryggen-bergen-kulturminne/viz.html">OKF Graph ↗</a>
+            <a class="demo-btn" href="https://catopaus.github.io/bryggen-bergen-kulturminne/bundle/research/bryggen-i-bergen-som-kulturminne.md">OKF .md ↗</a>
             <a class="demo-btn" href="https://github.com/CatoPaus/bryggen-bergen-kulturminne">Repo ↗</a>
           </div>
         </div>
@@ -471,8 +474,9 @@
             </div>
           </div>
           <div class="demo-links">
-            <a class="demo-btn studio" href="https://catopaus.github.io/northern-lights-co2-terminal-oygarden/">Open Live Studio ↗</a>
+            <a class="demo-btn studio" href="https://catopaus.github.io/northern-lights-co2-terminal-oygarden/">Live Studio ↗</a>
             <a class="demo-btn" href="https://catopaus.github.io/northern-lights-co2-terminal-oygarden/viz.html">OKF Graph ↗</a>
+            <a class="demo-btn" href="https://catopaus.github.io/northern-lights-co2-terminal-oygarden/bundle/research/northern-lights-co-mottaksterminal-i-oygarden.md">OKF .md ↗</a>
             <a class="demo-btn" href="https://github.com/CatoPaus/northern-lights-co2-terminal-oygarden">Repo ↗</a>
           </div>
         </div>
@@ -659,9 +663,9 @@
               <td>Compiles numbers/units/emails via W3C SSML 1.1 &amp; PLS 1.0, verifies non-English Voice Locks via 3-stage lexical QA + 0-token PCM EOF cutoff gate &amp; cosine tail taper, runs <code>gemini-decision-1</code> dual-voice routing (or auto-discovered Open-TTS), and packs audio cleanly under <code>--compact-media</code>.</td>
             </tr>
             <tr>
-              <td><strong>Compact Offline Studio (&lt;15 MB)</strong></td>
-              <td><code>a2ui.html</code> (<code>--compact-media</code> WebP + MP3) + <code>viz.html</code></td>
-              <td>Compiles the entire interactive studio (standalone WebP visuals, inline MP3 1:1 read-along narration, clickable source drawers, zero-dep ISO 32000-1 PDF reader, interactive <code>FlowDiagram</code> ASTs, quiz, scenarios, Cytoscape/SVG graph) into portable <code>&lt;15 MB</code> HTML (100% Googlebot-indexable!).</td>
+              <td><strong>1-Click GitHub Pages &amp; AI-Crawler Endpoints</strong></td>
+              <td><code>.github/workflows/pages.yml</code> (<code>check-bundle</code> guard)</td>
+              <td>Ships built into the upstream template: skips cleanly on fresh clones, then auto-deploys <code>/</code> (<code>&lt;15 MB</code> <code>--compact-media</code> WebP + MP3 Studio), <code>/viz.html</code>, and raw plain-text OKF v0.3 Markdown at <code>/bundle/*</code> (<code>~20 KB</code> gzip YAML provenance + citations for AI crawlers) with zero duplicate MB in Git once <code>Pages → Source: GitHub Actions</code> is enabled.</td>
             </tr>
             <tr>
               <td><strong>Clone &amp; Extend (Top-Bar Run Switcher)</strong></td>
