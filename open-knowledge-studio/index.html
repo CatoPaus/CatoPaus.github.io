@@ -320,6 +320,28 @@
       overflow-x: auto;
     }
 
+    .prompt-item { margin-top: 14px; }
+    .prompt-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 6px;
+    }
+    .prompt-label {
+      font-family: var(--mono); font-size: 0.78rem; font-weight: 700;
+      letter-spacing: 0.6px; color: var(--accent-cyan);
+    }
+    .copy-btn {
+      padding: 3px 9px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--bg-pill); color: var(--text-secondary);
+      font-family: var(--mono); font-size: 11px; cursor: pointer;
+    }
+    .copy-btn:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    pre.prompt-box {
+      margin: 0; padding: 12px 14px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg-surface-2);
+      font-family: var(--mono); font-size: 0.82rem; line-height: 1.5;
+      color: var(--text-primary); white-space: pre-wrap; word-break: break-word;
+    }
+
     footer {
       margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border);
       display: flex; align-items: center; justify-content: space-between;
@@ -714,6 +736,34 @@
       </div>
 
       <div class="panel" style="margin-top: 16px;">
+        <p><strong>Copy-Paste Antigravity Starter Prompts</strong> — Clone <code>CatoPaus/open-knowledge-studio</code> into a domain-named folder, open it in Antigravity, and paste one of three execution modes:</p>
+
+        <div class="prompt-item">
+          <div class="prompt-head">
+            <span class="prompt-label">01 // INTERACTIVE GUIDED MODE (WITH (RECOMMENDED) CHOICES)</span>
+            <button class="copy-btn" type="button" data-copy="prompt-1">Copy</button>
+          </div>
+          <pre class="prompt-box" id="prompt-1">Initialize this Open Knowledge Studio project.</pre>
+        </div>
+
+        <div class="prompt-item">
+          <div class="prompt-head">
+            <span class="prompt-label">02 // PRE-APPROVED (RECOMMENDED) + HUMAN INTERMISSION REVIEW</span>
+            <button class="copy-btn" type="button" data-copy="prompt-2">Copy</button>
+          </div>
+          <pre class="prompt-box" id="prompt-2">Initialize and run this Open Knowledge Studio project. I approve all (Recommended) options in advance (pause at Stage 1 Intermission for my source review). Output is English.</pre>
+        </div>
+
+        <div class="prompt-item">
+          <div class="prompt-head">
+            <span class="prompt-label">03 // FULL UNATTENDED END-TO-END COLD RUN (USED FOR ALL 4 LIVE SHOWCASES)</span>
+            <button class="copy-btn" type="button" data-copy="prompt-3">Copy</button>
+          </div>
+          <pre class="prompt-box" id="prompt-3">Initialize and run this Open Knowledge Studio project end-to-end. I approve all (Recommended) options in advance, and you may skip the Stage 1 Intermission pause and verify sources on my behalf (--by "human:Cato-Paus-Skrede") after completing your full pre-verification source audit and remediation. Output is English.</pre>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top: 16px;">
         <p><strong>Cite Open Knowledge Studio (<code>CITATION.cff</code> · CFF v1.2.0):</strong></p>
         <pre class="cite-box">@software{skrede2026openknowledgestudio,
   author       = {Skrede, Cato Paus},
@@ -767,6 +817,18 @@
         const mode = order[idx];
         localStorage.setItem('theme', mode);
         apply(mode);
+      });
+
+      document.querySelectorAll('.copy-btn').forEach(function (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          const target = document.getElementById(copyBtn.getAttribute('data-copy'));
+          if (!target) return;
+          navigator.clipboard.writeText(target.textContent || '').then(function () {
+            const orig = copyBtn.textContent;
+            copyBtn.textContent = 'Copied ✓';
+            setTimeout(function () { copyBtn.textContent = orig; }, 1600);
+          });
+        });
       });
     })();
   </script>
