@@ -40,6 +40,7 @@
         "url": "https://catopaus.github.io/open-knowledge-studio/",
         "datePublished": "2026-12-04",
         "dateModified": "2026-12-15",
+        "discussionUrl": "https://github.com/open-knowledge-format/open-knowledge-format/discussions/49",
         "author": {
           "@type": "Person",
           "@id": "https://catopaus.github.io/#person",
@@ -355,7 +356,8 @@
       <div class="cta-row">
         <a class="cta-pill primary" href="#live-showcases">Try 4 Live Studios ↓</a>
         <a class="cta-pill" href="https://github.com/CatoPaus/open-knowledge-studio">Source Code (MIT) ↗</a>
-        <a class="cta-pill" href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/STANDARDS_AND_REFERENCES.md">STANDARDS_AND_REFERENCES.md ↗</a>
+        <a class="cta-pill" href="https://github.com/open-knowledge-format/open-knowledge-format/discussions/49">OKF Field Notes #49 ↗</a>
+        <a class="cta-pill" href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/STANDARDS_AND_REFERENCES.md">Standards Map ↗</a>
         <a class="cta-pill" href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/CITATION.cff">CITATION.cff ↗</a>
       </div>
 
@@ -517,6 +519,9 @@
       <div class="panel">
         <p>
           Rather than bloating prompts with brittle instructions, Open Knowledge Studio enforces <strong>Progressive Disclosure</strong> (<code>STANDARDS_AND_REFERENCES.md</code> is read on demand when extending parsers, never pasted into stage prompts), maintains a strict <strong>Server ↔ Client Mirror Rule</strong> (<code>src/okf/provenance.ts</code> ↔ <code>src/a2ui/client/studio.js</code>, verified by <strong>309/309</strong> zero-token assertions in <code>self-tests.ts</code>), and locks its 3 upstream open protocols in <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/UPSTREAM_LOCK.json"><code>UPSTREAM_LOCK.json</code> ↗</a> via <code>npm run spec:check</code> (with Git Smart-HTTP <code>info/refs</code> rate-limit resilience).
+        </p>
+        <p>
+          <strong>Upstream OKF Community Field Notes:</strong> Read the full engineering write-up in <a href="https://github.com/open-knowledge-format/open-knowledge-format/discussions/49"><strong>OKF Discussion #49</strong> (<em>"Using OKF v0.3 as a compile-time epistemic gate between live research and sealed synthesis"</em>) ↗</a>—covering the sealed Stage 1 → Stage 2 chain-of-custody boundary, normalized <code>x-content-sha256</code> drift detection across <code>165</code> re-checked URLs, <code>x-adjudications</code> conflict rulings, <code>x-inline-pdf-blocked</code> + zero-dep ISO 32000-1 PDF verification, and the 4 live raw <code>/bundle/index.md</code> + zero-CDN <code>viz.html</code> + <code>A2UI v1.0</code> Studios.
         </p>
       </div>
       <div class="table-wrap">
