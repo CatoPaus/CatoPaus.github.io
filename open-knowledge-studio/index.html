@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Open Knowledge Studio — Auditable Enterprise AI vs. Black-Box RAG, System-1 Decisions &amp; Live Studios — Cato Paus Skrede</title>
-  <meta name="description" content="Open Knowledge Studio v2.0 &amp; Google Antigravity Plugin by Cato Paus Skrede: auditable, verifiable AI vs. black-box RAG (~10 min &amp; ~$1.50 API compute vs. $15k–$50k manual SME work). Zero runtime deps, 321/321 self-tests, gemini-decision-2 System-1 gates on Gemini 4, clean OKF v0.3 §4.1 x-okstudio-* namespace, HTTP 202 WAF detection, character-span PDF grounding (48 KB ~80-page reader), keyless Open-Media visual firewall, split-and-stitch TTS QA &amp; 4 live studios." />
+  <meta name="description" content="Open Knowledge Studio v2.0 &amp; Google Antigravity Plugin by Cato Paus Skrede (321/321 tests, 0 runtime deps): auditable enterprise AI vs. black-box RAG powered by Google Gemini Decision 2 (~$0.01 decision cost/course · 186/186 live calls · $0.0421 across 4 full multimodal courses), strict OKF v0.3 §4.1 x-okstudio-* namespace, 3× deeper 48 KB (48,000-char) offline PDF verification, keyless Open-Media visual firewall, /init parallel cold runs &amp; 4 zero-defect live studios (23/23 text-free visuals, 57.7 min audio, 0 clipped segments)." />
   <meta name="author" content="Cato Paus Skrede" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://catopaus.github.io/open-knowledge-studio/" />
@@ -13,8 +13,8 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Cato Paus Skrede" />
-  <meta property="og:title" content="Open Knowledge Studio — Auditable Enterprise AI vs. Black-Box RAG (~$1.50/Run, 0 Lock-In)" />
-  <meta property="og:description" content="Turn AI from black-box chat into auditable, click-to-verify knowledge products (~10 min &amp; ~$1.50 vs. $15k–$50k SME production). 321/321 tests, gemini-decision-2 on Gemini 4, OKF v0.3 §4.1 x-okstudio-* cutover, character-span PDF grounding (48 KB reader), keyless Open-Media visual firewall &amp; 4 live studios." />
+  <meta property="og:title" content="Open Knowledge Studio — Gemini Decision 2 (~$0.01/Course), OKF §4.1 &amp; 4 Zero-Defect Studios" />
+  <meta property="og:description" content="4/4 zero-defect automated cold runs on Google Gemini Decision 2 (186/186 live calls, 421K input tokens, 0 output tokens, $0.0421 total across 4 full multimodal courses), strict OKF v0.3 §4.1 x-okstudio-* namespace, 3× deeper 48 KB PDF verification, 23/23 text-free visuals &amp; 57.7 min studio audio (0 clipped segments)." />
   <meta property="og:url" content="https://catopaus.github.io/open-knowledge-studio/" />
   <meta property="og:image" content="https://catopaus.github.io/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -23,8 +23,8 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@cato_paus" />
   <meta name="twitter:creator" content="@cato_paus" />
-  <meta name="twitter:title" content="Open Knowledge Studio — Auditable AI vs. Black-Box RAG (~$1.50/Run)" />
-  <meta name="twitter:description" content="321/321 tests · 0 deps · gemini-decision-2 on Gemini 4 · OKF v0.3 §4.1 x-okstudio-* · HTTP 202 WAF guard · Split-and-Stitch TTS QA · 4 live studios (189 sources, 25/25 1K visuals)." />
+  <meta name="twitter:title" content="Open Knowledge Studio — Gemini Decision 2 (~$0.01/Course) &amp; 4 Zero-Defect Studios" />
+  <meta name="twitter:description" content="321/321 tests · 0 deps · gemini-decision-2 (#1 Decision Index 79, $0.0421 across all 4 courses) · OKF v0.3 §4.1 x-okstudio-* · 48 KB PDF verifier · 23/23 text-free visuals · 57.7m audio (0 clips)." />
   <meta name="twitter:image" content="https://catopaus.github.io/assets/og-card.png" />
 
   <!-- Structured Data -->
@@ -36,7 +36,7 @@
         "@type": "TechArticle",
         "@id": "https://catopaus.github.io/open-knowledge-studio/#article",
         "headline": "Open Knowledge Studio v2.0 — Auditable Enterprise AI vs. Black-Box RAG, Live System-1 Decision Engine, Native A2UI MCP v1.0 & 4 Live Showcases",
-        "description": "Architecture deep-dive, executive ROI business case, and live 2x2 showcase quartet for Open Knowledge Studio v2.0 (0 runtime npm deps, 321/321 self-tests): turning black-box AI synthesis into an auditable, verifiable knowledge manufacturing line (~10 minutes and ~$1.50 API compute vs. $15,000–$50,000 and 4–8 weeks of manual SME/agency production) with 100% Git-owned IP and zero SaaS or vector-DB vendor lock-in. Defaults System-1 Decisions to gemini-decision-2 (262,144-token window, 0 output tokens, resilient gemini-decision-1 fallback) across the Gemini 4 Trio, enforces clean OKF v0.3 §4.1 x-okstudio-* producer-namespaced extension keys (x-okstudio-content-sha256, x-okstudio-adjudications, x-okstudio-license, x-okstudio-span-pages) with HTTP 202 WAF bot-challenge detection, adds google/langextract-compatible Character-Span PDF & Private-Corpus Grounding (DP + Token-LCS [start, end) alignment, 48 KB ~80-page ISO 32000-1 PDF Verification Reader with [Page N] jump badges), Keyless Open-Media Visual Grounding & License Firewall, Stage 2 JSON title delimiter sanitization, and year-dense TTS chunk balancing with midpoint Split-and-Stitch clipped-utterance recovery across 4 live showcases (189 live-verified primary sources, 25/25 first-pass text-free 1K illustrations, 57.5 minutes of 0-retry studio audio).",
+        "description": "Architecture deep-dive, executive ROI business case, and 4/4 zero-defect live showcase benchmark for Open Knowledge Studio v2.0 (581417c6, 0 runtime npm deps, 321/321 self-tests): turning black-box AI synthesis into an auditable, verifiable knowledge manufacturing line (~10 minutes and ~$1.50 API compute vs. $15,000–$50,000 and 4–8 weeks of manual SME/agency production) with 100% Git-owned IP and zero SaaS or vector-DB vendor lock-in. Runs System-1 cognitive routing & multimodal QA on Google Gemini Decision 2 (gemini-decision-2, #1 Decision Index 79, ~290 ms text routing latency, $0.10/1M input tokens, 0 output tokens, automatic gemini-decision-1 fallback) verified across 186/186 live evaluateDecisions calls (421,145 input tokens, $0.0421 combined across all 4 full multimodal courses, ~$0.01/course), enforces strict OKF v0.3 §4.1 x-okstudio-* producer namespacing per upstream OKF Discussion #49 & Issue #35 (0 unprefixed x-* keys), upgrades offline ISO 32000-1 PDF verification 3x from 16 KB to 48 KB (48,000 chars) with page-chip & claim-span highlighting, adds one-command /init + /reset-coldruns parallel multi-project orchestration, and ships 4 live studios (158 primary sources + 12 Open-Data refs, 23/23 text-free illustrations, 57.7 minutes of studio narration with 0 clipped segments).",
         "url": "https://catopaus.github.io/open-knowledge-studio/",
         "datePublished": "2026-12-04",
         "dateModified": "2026-12-16",
@@ -464,20 +464,20 @@
 
       <div class="stat-row">
         <div class="stat">
-          <div class="stat-val">~$1.50</div>
-          <div class="stat-label">Avg full auto run (incl. WebP + MP3)</div>
+          <div class="stat-val">~$0.01</div>
+          <div class="stat-label">Decision-2 cost/course ($0.0421 × 4)</div>
         </div>
         <div class="stat">
-          <div class="stat-val">7 Gates</div>
-          <div class="stat-label">Live 0-output-token System-1 decisions</div>
+          <div class="stat-val">186/186</div>
+          <div class="stat-label">Live gemini-decision-2 calls · 0 out tok</div>
         </div>
         <div class="stat">
-          <div class="stat-val">26+ Specs</div>
-          <div class="stat-label">ISO, RFC, W3C, CLDR &amp; OGC in code</div>
+          <div class="stat-val">48 KB PDF</div>
+          <div class="stat-label">3× deeper offline verifier · OKF §4.1</div>
         </div>
         <div class="stat">
           <div class="stat-val">321 Tests</div>
-          <div class="stat-label">0 runtime deps · Antigravity Plugin</div>
+          <div class="stat-label">0 runtime deps · 4/4 zero-defect runs</div>
         </div>
       </div>
     </header>
@@ -597,24 +597,24 @@
         </div>
       </div>
 
-      <h2 class="section-title" id="live-showcases"><span class="section-num">03 //</span> Live 2×2 Showcase Quartet — Compiled End-to-End with OKS v2.0</h2>
+      <h2 class="section-title" id="live-showcases"><span class="section-num">03 //</span> Live 2×2 Showcase Quartet — 4/4 Zero-Defect Automated Cold Runs</h2>
       <div class="panel">
         <p>
-          Four real, self-contained <code>--compact-media</code> studios deployed via the upstream template's built-in <strong>1-click GitHub Pages workflow</strong> (<code>.github/workflows/pages.yml</code> with a <code>check-bundle</code> guard — skips cleanly on fresh template clones, then auto-deploys <code>/</code>, <code>/viz.html</code>, and <code>/bundle/*</code> with zero duplicate MB in Git once a run is pushed and <code>Pages → Source: GitHub Actions</code> is enabled). Together they deliver <strong>189 live-verified primary sources</strong>, <strong>25/25 first-pass text-free <code>1K</code> editorial illustrations</strong> (Open-Media landmark-seeded with SHA-256 attribution pills), <strong>57.5 minutes</strong> of 0-retry studio audio, a <strong><code>1100px</code> centered editorial reading measure</strong> with responsive auto-stacking <code>FlowDiagram</code> AST cards &amp; pipe-safe GFM table citations, upgraded <strong><code>48 KB</code> (~80-page) in-Studio ISO 32000-1 PDF Verification Readers</strong> with <code>[Page N]</code> jump badges, and lightweight plain-text <strong>OKF v0.3 Markdown endpoints</strong> (<code>/bundle/research/*.md</code> + <code>/bundle/index.md</code>) so AI crawlers &amp; LLM grounders read full YAML provenance directly.
+          Four real, self-contained <code>--compact-media</code> studios compiled via one-command <code>/init</code> automated parallel cold runs (<code>581417c6</code>, <strong>4/4 zero-defect</strong>) and deployed via built-in <strong>1-click GitHub Pages</strong> (<code>.github/workflows/pages.yml</code> publishing <code>/</code>, <code>/viz.html</code>, and raw <code>/bundle/*</code> OKF v0.3 §4.1 Markdown). Verified across <strong>186/186 live <code>gemini-decision-2</code> calls</strong> (<code>421,145</code> input tokens, <code>0</code> output tokens, <strong>$0.0421 combined decision cost across all 4 courses</strong>), together they ship <strong>158 primary sources + 12 Open-Data references</strong>, <strong>23/23 text-free <code>16:9</code> illustrations</strong>, <strong>57.7 minutes</strong> of dual-voice studio narration (<strong>0 clipped segments</strong>), <strong>3× deeper <code>48 KB</code> (<code>48,000</code>-char) offline ISO 32000-1 PDF verifiers</strong> with page-chip &amp; claim-span highlighting, and a <strong><code>1100px</code> centered editorial reading measure</strong>.
         </p>
       </div>
       <div class="grid-2">
         <div class="card">
           <div>
-            <h3>GLOBAL DEV // ENGLISH (en-US)</h3>
-            <div class="showcase-title">EU AI Act — Open-Source &amp; GPAI Guide</div>
+            <h3>GLOBAL DEV // ENGLISH (en-US · f571296 · 8.95 MB)</h3>
+            <div class="showcase-title">EU AI Act — Open-Source &amp; GPAI Studio</div>
             <p>
-              Grounded directly in <strong>31 verified primary EU/OSI sources</strong> + <strong>4 EU Publications Office Cellar REST API</strong> <code>type: Reference</code> concepts (<code>Regulation (EU) 2024/1689</code> &amp; <code>2026/1744</code>, <code>EC C(2025) 5045</code>, <code>OSAID 1.0</code>) with compliance checklists, scenarios &amp; 48 KB PDF verifier.
+              <strong>18 primary EU/OSI sources</strong> + <strong>4 EU Publications Office CELLAR Open-Data references</strong>, <code>6</code> text-free illustrations, <code>6</code> interactive Mermaid flowcharts, and <code>15.2m</code> dual-voice <code>en-US</code> studio narration.
             </p>
             <div class="demo-meta">
-              <span class="pill">31 sources · 4 Cellar API refs</span>
-              <span class="pill">6 text-free 1K visuals</span>
-              <span class="pill">14.6 min dual-voice en-US · 48 KB PDF</span>
+              <span class="pill">18 sources + 4 CELLAR refs</span>
+              <span class="pill">6 text-free visuals · 6 flowcharts</span>
+              <span class="pill">15.2m audio · 8.95 MB</span>
             </div>
           </div>
           <div class="demo-links">
@@ -627,15 +627,15 @@
 
         <div class="card">
           <div>
-            <h3>GLOBAL GEOSPATIAL // ENGLISH (en-US)</h3>
+            <h3>GLOBAL GEOSPATIAL // ENGLISH (en-US · 76fc5f1 · 8.86 MB)</h3>
             <div class="showcase-title">Yosemite Valley Visitor &amp; Backcountry Safety</div>
             <p>
-              Grounded in <strong>59 verified primary federal/state sources</strong> (<code>36 CFR</code>, NPS Compendium, USGS Pohono Gage, NOAA CNRFC) with Wikimedia Commons + Openverse (<code>Public Domain</code>/<code>PDM-1.0</code>/<code>CC-BY-2.0</code>) landmark-seeded visuals &amp; <code>FlowDiagram</code> decision trees.
+              <strong>52 primary NPS/USGS/NOAA sources</strong>, <strong>6 <code>Public Domain</code>/<code>CC0</code>/<code>CC-BY</code> open-media-seeded</strong> text-free illustrations, <code>13.8m</code> dual-voice <code>en-US</code> studio audio, and <strong>4 × <code>48 KB</code></strong> offline PDF verifiers.
             </p>
             <div class="demo-meta">
-              <span class="pill">59 federal/state sources</span>
-              <span class="pill">6 Open-Media 1K visuals</span>
-              <span class="pill">11.3 min dual-voice en-US · 4 PDF verifiers</span>
+              <span class="pill">52 NPS/USGS/NOAA sources</span>
+              <span class="pill">6 PD/CC0/CC-BY visuals</span>
+              <span class="pill">13.8m audio · 4 PDFs · 8.86 MB</span>
             </div>
           </div>
           <div class="demo-links">
@@ -648,15 +648,15 @@
 
         <div class="card">
           <div>
-            <h3>NORWAY HERITAGE // NORWEGIAN (nb-NO)</h3>
+            <h3>NORWAY HERITAGE // NORWEGIAN (nb-NO · 1000d3d · 9.71 MB)</h3>
             <div class="showcase-title">Bryggen in Bergen — UNESCO World Heritage</div>
             <p>
-              <strong>56 verified primary sources</strong> (Lovdata <em>Kulturminneloven</em>, Brreg, Kartverket <code>DTM1</code>/<code>DOM1</code> LiDAR <strong>11.75 m</strong> roof height, Riksantikvaren), <strong>7/7 Open-Media-seeded</strong> (<code>CC-BY-2.0</code>/<code>PDM-1.0</code>) text-free 1K visuals &amp; verified dual-voice <code>nb-NO</code> broadcast narration.
+              <strong>38 primary sources</strong> + <strong>4 Lovdata/Brreg/Kartverket LiDAR Open-Data references</strong>, <strong>6 <code>CC0</code>/<code>CC-BY</code> heritage-seeded</strong> text-free illustrations, and <code>15.8m</code> Norwegian dual-voice studio narration.
             </p>
             <div class="demo-meta">
-              <span class="pill">56 sources · 11.75 m LiDAR</span>
-              <span class="pill">7/7 Open-Media 1K visuals</span>
-              <span class="pill">19.9 min dual-voice nb-NO · 7 PDF verifiers</span>
+              <span class="pill">38 sources + 4 LiDAR/Open-Data</span>
+              <span class="pill">6 CC0/CC-BY heritage visuals</span>
+              <span class="pill">15.8m nb-NO audio · 9.71 MB</span>
             </div>
           </div>
           <div class="demo-links">
@@ -669,15 +669,15 @@
 
         <div class="card">
           <div>
-            <h3>NORWAY INDUSTRIAL CCS // NORWEGIAN (nb-NO)</h3>
+            <h3>NORWAY INDUSTRIAL CCS // NORWEGIAN (nb-NO · 7fc4bee · 8.60 MB)</h3>
             <div class="showcase-title">Northern Lights CO₂ Terminal Øygarden</div>
             <p>
-              <strong>43 verified primary sources</strong> (Lovdata, Brreg, Kartverket <code>DTM1</code>/<code>DOM1</code> LiDAR <strong>5.0 m</strong> building height, Havtil, Miljødirektoratet), 6 text-free 1K editorial illustrations, locked <code>nb-NO</code> studio narration &amp; 16 in-Studio 48 KB PDF verifiers.
+              <strong>50 primary sources</strong> + <strong>4 Lovdata/Brreg/Kartverket Open-Data references</strong>, <code>5</code> text-free illustrations, <code>12.9m</code> Norwegian dual-voice studio audio, and <strong>21 × <code>48 KB</code></strong> offline PDF verifiers.
             </p>
             <div class="demo-meta">
-              <span class="pill">43 sources · 5.0 m LiDAR</span>
-              <span class="pill">6 text-free 1K visuals</span>
-              <span class="pill">11.8 min locked nb-NO · 16 PDF verifiers</span>
+              <span class="pill">50 sources + 4 Open-Data refs</span>
+              <span class="pill">5 text-free visuals</span>
+              <span class="pill">12.9m audio · 21 PDFs · 8.60 MB</span>
             </div>
           </div>
           <div class="demo-links">
@@ -720,9 +720,9 @@
         </div>
 
         <div class="card">
-          <h3>05 // CHARACTER-SPAN PDF &amp; CORPUS GROUNDING (<code>cli:ingest</code>)</h3>
+          <h3>05 // 3× DEEPER CHARACTER-SPAN PDF &amp; CORPUS GROUNDING (<code>cli:ingest</code>)</h3>
           <p>
-            <code>google/langextract</code>-compatible deterministic <strong>DP + Token-LCS</strong> character-interval <code>[start, end)</code> alignment with zero-token hallucination rejection (<code>char_interval = None</code>), <strong>W3C Web Annotation</strong> <code>TextQuoteSelector</code>/<code>TextPositionSelector</code>, <strong>IETF RFC 5147</strong> <code>#char=</code>, <strong>WICG</strong> <code>#:~:text=</code> Scroll-to-Text Fragments, and an upgraded <strong>48 KB (~80-page)</strong> sandboxed in-Studio ISO 32000-1 PDF Verification Reader with <code>[Page N]</code> jump badges.
+            <code>google/langextract</code>-compatible deterministic <strong>DP + Token-LCS</strong> character-interval <code>[start, end)</code> alignment with zero-token hallucination rejection (<code>char_interval = None</code>), <strong>W3C Web Annotation</strong> <code>TextQuoteSelector</code>/<code>TextPositionSelector</code>, <strong>IETF RFC 5147</strong> <code>#char=</code>, <strong>WICG</strong> <code>#:~:text=</code> Scroll-to-Text Fragments, and a <strong>3× deeper 48 KB (<code>48,000</code>-char, upgraded from <code>16 KB</code>)</strong> sandboxed in-Studio ISO 32000-1 PDF Verification Reader with exact page-chip &amp; claim-span highlighting.
           </p>
         </div>
 
@@ -740,7 +740,7 @@
           Rather than bloating prompts with brittle instructions, Open Knowledge Studio enforces <strong>Progressive Disclosure</strong> (<code>STANDARDS_AND_REFERENCES.md</code> is read on demand when extending parsers, never pasted into stage prompts), maintains a strict <strong>Server ↔ Client Mirror Rule</strong> (<code>src/okf/provenance.ts</code> ↔ <code>src/a2ui/client/studio.js</code>, verified by <strong>321/321</strong> zero-token assertions in <code>self-tests.ts</code>), enforces a clean <strong>OKF v0.3 §4.1 <code>x-okstudio-*</code> producer extension namespace</strong> (dropping legacy bare <code>x-*</code> fallbacks), and locks its 3 upstream open protocols in <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/UPSTREAM_LOCK.json"><code>UPSTREAM_LOCK.json</code> ↗</a> via <code>npm run spec:check</code> (with Git Smart-HTTP <code>info/refs</code> rate-limit resilience).
         </p>
         <p>
-          <strong>Upstream OKF Community Field Notes:</strong> Read the full engineering write-up in <a href="https://github.com/open-knowledge-format/open-knowledge-format/discussions/49"><strong>OKF Discussion #49</strong> (<em>"Using OKF v0.3 as a compile-time epistemic gate between live research and sealed synthesis"</em>) ↗</a>—covering the sealed Stage 1 → Stage 2 chain-of-custody boundary, normalized <code>x-content-sha256</code> drift detection across <code>165</code> re-checked URLs, <code>x-adjudications</code> conflict rulings, <code>x-inline-pdf-blocked</code> + zero-dep ISO 32000-1 PDF verification, and the 4 live raw <code>/bundle/index.md</code> + zero-CDN <code>viz.html</code> + <code>A2UI v1.0</code> Studios.
+          <strong>Upstream OKF Community Field Notes:</strong> Following upstream <code>open-knowledge-format</code> maintainer review in <a href="https://github.com/open-knowledge-format/open-knowledge-format/discussions/49"><strong>OKF Discussion #49</strong> ↗</a> &amp; <a href="https://github.com/open-knowledge-format/open-knowledge-format/issues/35"><strong>Issue #35</strong> ↗</a>, all producer extension keys use strict <strong>OKF v0.3 §4.1 <code>x-okstudio-*</code> namespacing</strong> (<code>x-okstudio-content-sha256</code>, <code>x-okstudio-etag</code>, <code>x-okstudio-http-status</code>, <code>x-okstudio-adjudications</code>, <code>x-okstudio-inline-pdf-blocked</code>, <code>x-okstudio-quote</code>, <code>x-okstudio-char-interval</code>, <code>x-okstudio-page</code>, <code>x-okstudio-license</code>) with <strong>0 unprefixed <code>x-*</code> keys</strong>.
         </p>
       </div>
       <div class="table-wrap">
@@ -787,10 +787,10 @@
         </table>
       </div>
 
-      <h2 class="section-title"><span class="section-num">06 //</span> Live System-1 Decision Engine (<code>gemini-decision-2</code>) → System-2 Gemini 4 Trio</h2>
+      <h2 class="section-title"><span class="section-num">06 //</span> Live System-1 Decision Engine (<code>gemini-decision-2</code> · ~$0.01/Course) → Gemini 4 Trio</h2>
       <div class="panel">
         <p>
-          <strong>Shipped in <code>src/interactions/decisions.ts</code> (0 runtime deps):</strong> Stage contracts declare <code>model: auto</code> and <code>thinkingLevel: auto</code> with a <code>minTier</code> floor (<code>light | standard | deep</code>). A provider-abstract System-1 Decision Engine (<code>OKS_DECISION_PROVIDER=google|jev|openai|auto</code> defaulting to Google <strong><code>gemini-decision-2</code></strong> on <code>POST /v1beta/decisions</code> with a <code>262,144</code>-token context window and automatic <code>gemini-decision-1</code> fallback on <code>404/429/5xx</code>, plus TypeSafe <code>Jev</code> / Cloudflare <code>Clef</code> on <code>POST /v1/systemone</code>, OpenAI <code>gpt-6-luna</code> on <code>POST /v1/decisions</code>, and <code>gemini-4-hydrogen</code> <code>LOW</code> fallback) evaluates <code>noul</code>, <code>choice</code>, and <code>score</code> checkpoints in a single forward pass at <strong>0 output tokens</strong> and logs every calibrated probability on disk in <code>decision_trace.json</code>:
+          <strong>Shipped in <code>src/interactions/decisions.ts</code> (0 runtime deps):</strong> Stage contracts declare <code>model: auto</code> and <code>thinkingLevel: auto</code> with a <code>minTier</code> floor (<code>light | standard | deep</code>). Our provider-abstract System-1 Decision Engine defaults to Google <strong><code>gemini-decision-2</code></strong> (<strong>#1 Decision Index <code>79</code></strong>, <code>~290 ms</code> text routing latency, <code>$0.10 / 1M</code> input tokens, <code>0</code> output tokens, <code>262,144</code>-token window, automatic <code>gemini-decision-1</code> fallback on <code>404/429/5xx</code>, plus TypeSafe <code>Jev</code> / Cloudflare <code>Clef</code>, OpenAI <code>gpt-6-luna</code>, and <code>gemini-4-hydrogen</code> <code>LOW</code> fallback). Verified across <strong>186/186 live <code>evaluateDecisions</code> calls</strong> in our 4-repo benchmark (<code>421,145</code> input tokens, <code>0</code> output tokens, <strong>$0.0421 combined decision cost across all 4 full multimodal courses</strong>), logged on disk in <code>decision_trace.json</code>:
         </p>
       </div>
       <div class="grid-3">
@@ -825,14 +825,14 @@
         <div class="card">
           <h3>05 // OPEN-MEDIA SUBJECT &amp; VISUAL SCRIBBLE QA</h3>
           <p>
-            0-output-token <code>gemini-decision-2</code> physical-vs-abstract gating steers keyless Open-Media landmark harvesting (<code>cli:open-media</code>), while native multimodal inspection (<code>03_visuals_qa_*</code>) checks every <code>16:9</code> <code>1K</code> illustration for leaked text/scribbles (<code>&gt;= 0.65</code>)—achieving <strong>25/25</strong> first-pass text-free renders across all 4 live showcases.
+            0-output-token <code>gemini-decision-2</code> physical-vs-abstract gating steers keyless Open-Media landmark harvesting (<code>cli:open-media</code>), while native multimodal inspection (<code>03_visuals_qa_*</code>) checks every <code>16:9</code> illustration for leaked text/scribbles (<code>&gt;= 0.65</code>)—achieving <strong>23/23</strong> text-free illustrations across all 4 zero-defect cold runs.
           </p>
         </div>
 
         <div class="card">
           <h3>06 &amp; 07 // VOICE LOCK, SPLIT-AND-STITCH TTS &amp; DIRECTOR</h3>
           <p>
-            3-stage Voice-Lock lexical QA (<code>04_audio_voice_lock_qa</code>) + a <code>0</code>-token PCM EOF cutoff gate &amp; <code>gemini-decision-2</code> Audio QA auto-recover clipped utterances via <strong>midpoint Split-and-Stitch</strong> (with year-dense chunk balancing), while <code>04_audio_voice_director</code> assigns <code>primary</code> vs. <code>secondary</code> speaker in ~150 ms at 0 output tokens.
+            3-stage Voice-Lock lexical QA (<code>04_audio_voice_lock_qa</code>) + a <code>0</code>-token PCM EOF cutoff gate &amp; <code>gemini-decision-2</code> per-segment WAV Audio QA auto-recover clipped utterances via <strong>midpoint Split-and-Stitch</strong>—delivering <strong>57.7 minutes</strong> of studio narration with <strong>0 clipped segments</strong> across all 4 live studios.
           </p>
         </div>
       </div>
@@ -923,8 +923,8 @@
           <p>Runs natively on <strong>Node.js v22.15+ / v24+</strong> via <code>bin/oks.mjs</code> using native TypeScript type-stripping, <code>node:module</code> <code>registerHooks</code>, and built-in <code>fetch</code>—backed by <strong>321/321</strong> zero-token self-tests (<code>--test</code>).</p>
         </div>
         <div class="card">
-          <h3>FOLDER-NAME STEERING · HUMAN OR AUTO</h3>
-          <p>Name the cloned folder after your topic/site—<code>SessionStart</code> reads the folder name to auto-steer domain &amp; Open-Data discovery. Say <strong>"let's start"</strong> / <strong>"La oss starte"</strong> for guided human control, or fire one-prompt <strong>AUTO</strong> (<code>--compact-media</code> &lt;15 MB). Follow-up runs join the Studio's <strong>top-bar dropdown</strong> and reuse verified knowledge on disk.</p>
+          <h3>FOLDER-NAME STEERING · <code>/init</code> AUTO ORCHESTRATION</h3>
+          <p>Name the cloned folder after your topic/site—<code>SessionStart</code> reads the folder name to auto-steer domain &amp; Open-Data discovery. Say <strong>"let's start"</strong> / <strong>"La oss starte"</strong> for guided human control, or run one-command <strong><code>/init</code></strong> (and <code>/reset-coldruns</code> + <code>/init</code> for parallel multi-project cold runs + 4-agent verification). Follow-up runs join the Studio's <strong>top-bar dropdown</strong> and reuse verified knowledge on disk.</p>
         </div>
         <div class="card">
           <h3>ANTIGRAVITY PLUGIN + A2UI MCP</h3>
