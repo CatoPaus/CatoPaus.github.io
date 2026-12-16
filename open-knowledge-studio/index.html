@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Open Knowledge Studio — Auditable Enterprise AI vs. Black-Box RAG, System-1 Decisions &amp; Live Studios — Cato Paus Skrede</title>
-  <meta name="description" content="Open Knowledge Studio v2.0 &amp; Google Antigravity Plugin by Cato Paus Skrede: auditable, verifiable AI vs. black-box RAG (~10 min &amp; ~$1.50 API compute vs. $15k–$50k manual SME work). Zero runtime deps, 318/318 self-tests, character-span PDF grounding (langextract-compatible, 48 KB ~80-page ISO 32000-1 PDF reader), keyless Open-Media visual grounding &amp; license firewall, 7+ System-1 Decision gates on Gemini 4, 26+ ISO/RFC/W3C specs, 1100px editorial UX &amp; 4 live studios (189 verified sources, 25/25 first-pass text-free 1K visuals)." />
+  <meta name="description" content="Open Knowledge Studio v2.0 &amp; Google Antigravity Plugin by Cato Paus Skrede: auditable, verifiable AI vs. black-box RAG (~10 min &amp; ~$1.50 API compute vs. $15k–$50k manual SME work). Zero runtime deps, 321/321 self-tests, gemini-decision-2 System-1 gates on Gemini 4, clean OKF v0.3 §4.1 x-okstudio-* namespace, HTTP 202 WAF detection, character-span PDF grounding (48 KB ~80-page reader), keyless Open-Media visual firewall, split-and-stitch TTS QA &amp; 4 live studios." />
   <meta name="author" content="Cato Paus Skrede" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://catopaus.github.io/open-knowledge-studio/" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Cato Paus Skrede" />
   <meta property="og:title" content="Open Knowledge Studio — Auditable Enterprise AI vs. Black-Box RAG (~$1.50/Run, 0 Lock-In)" />
-  <meta property="og:description" content="Turn AI from black-box chat into auditable, click-to-verify knowledge products (~10 min &amp; ~$1.50 vs. $15k–$50k SME production). 318/318 tests, character-span PDF grounding (48 KB ~80-page reader), keyless Open-Media visual firewall, Gemini 4 + Decision-1 &amp; 4 live studios (189 verified sources, 25/25 text-free 1K visuals)." />
+  <meta property="og:description" content="Turn AI from black-box chat into auditable, click-to-verify knowledge products (~10 min &amp; ~$1.50 vs. $15k–$50k SME production). 321/321 tests, gemini-decision-2 on Gemini 4, OKF v0.3 §4.1 x-okstudio-* cutover, character-span PDF grounding (48 KB reader), keyless Open-Media visual firewall &amp; 4 live studios." />
   <meta property="og:url" content="https://catopaus.github.io/open-knowledge-studio/" />
   <meta property="og:image" content="https://catopaus.github.io/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -24,7 +24,7 @@
   <meta name="twitter:site" content="@cato_paus" />
   <meta name="twitter:creator" content="@cato_paus" />
   <meta name="twitter:title" content="Open Knowledge Studio — Auditable AI vs. Black-Box RAG (~$1.50/Run)" />
-  <meta name="twitter:description" content="318/318 tests · 0 deps · Character-span PDF grounding (48 KB reader) · Keyless Open-Media License Firewall · 189 verified sources &amp; 25/25 text-free 1K visuals across 4 live studios." />
+  <meta name="twitter:description" content="321/321 tests · 0 deps · gemini-decision-2 on Gemini 4 · OKF v0.3 §4.1 x-okstudio-* · HTTP 202 WAF guard · Split-and-Stitch TTS QA · 4 live studios (189 sources, 25/25 1K visuals)." />
   <meta name="twitter:image" content="https://catopaus.github.io/assets/og-card.png" />
 
   <!-- Structured Data -->
@@ -36,10 +36,10 @@
         "@type": "TechArticle",
         "@id": "https://catopaus.github.io/open-knowledge-studio/#article",
         "headline": "Open Knowledge Studio v2.0 — Auditable Enterprise AI vs. Black-Box RAG, Live System-1 Decision Engine, Native A2UI MCP v1.0 & 4 Live Showcases",
-        "description": "Architecture deep-dive, executive ROI business case, and live 2x2 showcase quartet for Open Knowledge Studio v2.0 (0 runtime npm deps, 318/318 self-tests): turning black-box AI synthesis into an auditable, verifiable knowledge manufacturing line (~10 minutes and ~$1.50 API compute vs. $15,000–$50,000 and 4–8 weeks of manual SME/agency production) with 100% Git-owned IP and zero SaaS or vector-DB vendor lock-in. Features google/langextract-compatible Character-Span PDF & Private-Corpus Grounding (deterministic DP + Token-LCS [start, end) alignment, zero-token char_interval = None hallucination rejection, W3C Web Annotation TextQuoteSelector/TextPositionSelector, IETF RFC 5147 #char=, WICG #:~:text=, and 48 KB ~80-page sandboxed ISO 32000-1 PDF Verification Reader with [Page N] jump badges), Keyless Open-Media Visual Grounding & License Firewall (gemini-decision-1 physical-vs-abstract gate + Wikimedia Commons, Openverse, USGS National Map US-GOV-PD & Geonorge/Kartverket CC-BY-4.0 OGC WMS with non-viral Public Domain/CC0/PDM/CC-BY/NLOD-2.0 enforcement and SHA-256 attribution pills), 1100px centered editorial reading UX with responsive auto-stacking FlowDiagram AST cards and pipe-safe GFM table citations, direct zero-SDK /v1beta/interactions and /v1beta/decisions wire clients across the Gemini 4 Trio, 26+ formal ISO/RFC/W3C/CLDR/OGC standards, Native A2UI MCP Extension v1.0, and 4 live showcases (189 live-verified primary sources, 25/25 first-pass text-free 1K illustrations, 57.5 minutes of 0-retry studio audio).",
+        "description": "Architecture deep-dive, executive ROI business case, and live 2x2 showcase quartet for Open Knowledge Studio v2.0 (0 runtime npm deps, 321/321 self-tests): turning black-box AI synthesis into an auditable, verifiable knowledge manufacturing line (~10 minutes and ~$1.50 API compute vs. $15,000–$50,000 and 4–8 weeks of manual SME/agency production) with 100% Git-owned IP and zero SaaS or vector-DB vendor lock-in. Defaults System-1 Decisions to gemini-decision-2 (262,144-token window, 0 output tokens, resilient gemini-decision-1 fallback) across the Gemini 4 Trio, enforces clean OKF v0.3 §4.1 x-okstudio-* producer-namespaced extension keys (x-okstudio-content-sha256, x-okstudio-adjudications, x-okstudio-license, x-okstudio-span-pages) with HTTP 202 WAF bot-challenge detection, adds google/langextract-compatible Character-Span PDF & Private-Corpus Grounding (DP + Token-LCS [start, end) alignment, 48 KB ~80-page ISO 32000-1 PDF Verification Reader with [Page N] jump badges), Keyless Open-Media Visual Grounding & License Firewall, Stage 2 JSON title delimiter sanitization, and year-dense TTS chunk balancing with midpoint Split-and-Stitch clipped-utterance recovery across 4 live showcases (189 live-verified primary sources, 25/25 first-pass text-free 1K illustrations, 57.5 minutes of 0-retry studio audio).",
         "url": "https://catopaus.github.io/open-knowledge-studio/",
         "datePublished": "2026-12-04",
-        "dateModified": "2026-12-15",
+        "dateModified": "2026-12-16",
         "discussionUrl": "https://github.com/open-knowledge-format/open-knowledge-format/discussions/49",
         "author": {
           "@type": "Person",
@@ -95,7 +95,11 @@
           "Google AI Interactions API",
           "Google AI Decisions API",
           "Gemini 4 Hydrogen Neon Carbon",
+          "gemini-decision-2",
           "gemini-decision-1",
+          "OKF v0.3 x-okstudio-* Namespace",
+          "HTTP 202 WAF Challenge Detection",
+          "TTS Split-and-Stitch Recovery",
           "gemini-nano-banana-3",
           "Cloudflare Clef",
           "OpenAI Decisions API",
@@ -129,7 +133,7 @@
             "name": "How does Open Knowledge Studio protect against EU AI Act and regulatory compliance liability?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Conflicting sources are quarantined in an interactive Intermission Studio for explicit human sign-off (x-adjudications and human-reviewed metadata) rather than silently averaged. Downstream synthesis runs strictly on the sealed bundle, what is verified in primary registries is cited verbatim, and internal company-specific items are explicitly separated into a Check Later verification drawer instead of guessed—creating a machine- and human-verifiable chain of custody."
+              "text": "Conflicting sources are quarantined in an interactive Intermission Studio for explicit human sign-off (OKF v0.3 §4.1 x-okstudio-adjudications and human-reviewed metadata) rather than silently averaged. Downstream synthesis runs strictly on the sealed bundle, what is verified in primary registries is cited verbatim, and internal company-specific items are explicitly separated into a Check Later verification drawer instead of guessed—creating a machine- and human-verifiable chain of custody."
             }
           },
           {
@@ -137,7 +141,7 @@
             "name": "How does zero-token regulatory drift detection work when upstream statutes or PDFs change?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Instead of letting knowledge bases decay silently until a customer reports outdated advice, Open Knowledge Studio runs zero-token cryptographic FIPS 180-4 SHA-256 (x-content-sha256), ETag, and Last-Modified HTTP audits (npm run cli:drift or oks_check_drift) across every source URL in workspace/bundle/. It pinpoints the exact upstream statute or PDF that changed or broke (404/410) so teams can re-compile updated studios in minutes."
+              "text": "Instead of letting knowledge bases decay silently until a customer reports outdated advice, Open Knowledge Studio runs zero-token cryptographic FIPS 180-4 SHA-256 (x-okstudio-content-sha256), ETag (x-okstudio-etag), and Last-Modified HTTP audits (npm run cli:drift or oks_check_drift) with HTTP 202 WAF bot-challenge detection across every source URL in workspace/bundle/. It pinpoints the exact upstream statute or PDF that changed or broke (404/410) without letting WAF challenges poison hashes, so teams can re-compile updated studios in minutes."
             }
           },
           {
@@ -472,7 +476,7 @@
           <div class="stat-label">ISO, RFC, W3C, CLDR &amp; OGC in code</div>
         </div>
         <div class="stat">
-          <div class="stat-val">318 Tests</div>
+          <div class="stat-val">321 Tests</div>
           <div class="stat-label">0 runtime deps · Antigravity Plugin</div>
         </div>
       </div>
@@ -485,7 +489,7 @@
           Most "deep research" AI tools are probabilistic guesswork: they throw one expensive chat model at every step, mispronounce numbers or organization codes in TTS, lose track of where a fact came from, cite stale or 404 PDFs, and dump walls of prose you still have to double-check by hand.
         </p>
         <p>
-          <strong>Open Knowledge Studio splits the work cleanly across three tiers.</strong> Everything a formal standard can prove runs in pure, zero-dependency TypeScript backed by <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/STANDARDS_AND_REFERENCES.md"><code>specification/STANDARDS_AND_REFERENCES.md</code> ↗</a> (HTTP headers, zero-dep ISO 32000-1 PDF text/date extraction &amp; inline PDF verification reader, Adobe XMP, Dublin Core, RFC 9110 redirects, CSP-blocked PDF checks, FIPS 180-4 SHA-256 live drift verification, and W3C SSML 1.1 / PLS 1.0 / ISO 80000-1 TTS compilation). Every bounded routing, gap-solvability, provenance, visual-QA, voice-lock, or speaker-register choice runs in a <strong>live 0-output-token System-1 Decision Engine (<code>gemini-decision-1</code>)</strong> logged in <code>decision_trace.json</code>. Only deep multi-source research and sealed synthesis hit <strong>System-2 Gemini 4</strong> tiers (<code>hydrogen</code> · <code>neon</code> · <code>carbon</code>). The result: near-100% reliability at an average cost of just <strong>~$1.50 per complete end-to-end run</strong>.
+          <strong>Open Knowledge Studio splits the work cleanly across three tiers.</strong> Everything a formal standard can prove runs in pure, zero-dependency TypeScript backed by <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/STANDARDS_AND_REFERENCES.md"><code>specification/STANDARDS_AND_REFERENCES.md</code> ↗</a> (HTTP headers, <code>HTTP 202</code> WAF bot-challenge detection, clean OKF v0.3 §4.1 <code>x-okstudio-*</code> provenance keys, zero-dep ISO 32000-1 PDF text/date extraction &amp; inline 48 KB PDF verification reader, Adobe XMP, Dublin Core, RFC 9110 redirects, CSP-blocked PDF checks, FIPS 180-4 SHA-256 live drift verification, and W3C SSML 1.1 / PLS 1.0 / ISO 80000-1 TTS compilation with midpoint Split-and-Stitch clipped-audio recovery). Every bounded routing, gap-solvability, provenance, Open-Media subject, visual-QA, voice-lock, or speaker-register choice runs in a <strong>live 0-output-token System-1 Decision Engine (<code>gemini-decision-2</code>, with automatic <code>gemini-decision-1</code> fallback)</strong> logged in <code>decision_trace.json</code>. Only deep multi-source research and sealed synthesis hit <strong>System-2 Gemini 4</strong> tiers (<code>hydrogen</code> · <code>neon</code> · <code>carbon</code>). The result: near-100% reliability at an average cost of just <strong>~$1.50 per complete end-to-end run</strong>.
         </p>
       </div>
 
@@ -581,11 +585,11 @@
         </div>
         <div class="faq-item">
           <h3 class="faq-q">How does Open Knowledge Studio protect against EU AI Act and regulatory compliance liability?</h3>
-          <p class="faq-a">Conflicting sources are quarantined in an interactive Intermission Studio for explicit human sign-off (<code>x-adjudications</code> and <code>human-reviewed</code> metadata) rather than silently averaged. Downstream synthesis runs strictly on the sealed bundle, what is verified in primary registries is cited verbatim, and internal company-specific items are explicitly separated into a <code>Check later</code> verification drawer instead of guessed—creating a machine- and human-verifiable chain of custody.</p>
+          <p class="faq-a">Conflicting sources are quarantined in an interactive Intermission Studio for explicit human sign-off (OKF v0.3 §4.1 <code>x-okstudio-adjudications</code> and <code>human-reviewed</code> metadata) rather than silently averaged. Downstream synthesis runs strictly on the sealed bundle, what is verified in primary registries is cited verbatim, and internal company-specific items are explicitly separated into a <code>Check later</code> verification drawer instead of guessed—creating a machine- and human-verifiable chain of custody.</p>
         </div>
         <div class="faq-item">
           <h3 class="faq-q">How does zero-token regulatory drift detection work when upstream statutes or PDFs change?</h3>
-          <p class="faq-a">Instead of letting knowledge bases decay silently until a customer reports outdated advice, Open Knowledge Studio runs zero-token cryptographic <code>FIPS 180-4 SHA-256</code> (<code>x-content-sha256</code>), <code>ETag</code>, and <code>Last-Modified</code> HTTP audits (<code>npm run cli:drift</code> / <code>oks_check_drift</code>) across every source URL in <code>workspace/bundle/</code>. It pinpoints the exact upstream statute or PDF that changed or broke (<code>404</code>/<code>410</code>) so teams can re-compile updated studios in minutes.</p>
+          <p class="faq-a">Instead of letting knowledge bases decay silently until a customer reports outdated advice, Open Knowledge Studio runs zero-token cryptographic <code>FIPS 180-4 SHA-256</code> (<code>x-okstudio-content-sha256</code>), <code>x-okstudio-etag</code>, and <code>Last-Modified</code> HTTP audits (<code>npm run cli:drift</code> / <code>oks_check_drift</code>) with <code>HTTP 202</code> WAF bot-challenge detection across every source URL in <code>workspace/bundle/</code>. It pinpoints the exact upstream statute or PDF that changed or broke (<code>404</code>/<code>410</code>) without letting WAF challenges poison hashes, so teams can re-compile updated studios in minutes.</p>
         </div>
         <div class="faq-item">
           <h3 class="faq-q">Who owns the generated knowledge IP, and is there any SaaS or vector-database vendor lock-in?</h3>
@@ -704,7 +708,7 @@
         <div class="card">
           <h3>03 // ON-THE-FLY ZERO-DEP MCP PLUGINS</h3>
           <p>
-            Instead of emitting throwaway scrape scripts, the engine scaffolds reusable, zero-dependency Node.js MCP plugins in <code>.agents/plugins/&lt;registry&gt;-mcp/</code> (<code>plugin.json</code>, <code>mcp_config.json</code>, <code>mcp/index.mjs</code>) supporting both <code>--sync</code> CLI refreshes and dual-framing <strong>JSON-RPC 2.0</strong> (<code>Content-Length</code> + NDJSON) stdio MCP mode—with <code>gemini-decision-1</code> ranking when <code>&gt;6</code> references compete for the Layer 2 budget.
+            Instead of emitting throwaway scrape scripts, the engine scaffolds reusable, zero-dependency Node.js MCP plugins in <code>.agents/plugins/&lt;registry&gt;-mcp/</code> (<code>plugin.json</code>, <code>mcp_config.json</code>, <code>mcp/index.mjs</code>) supporting both <code>--sync</code> CLI refreshes and dual-framing <strong>JSON-RPC 2.0</strong> (<code>Content-Length</code> + NDJSON) stdio MCP mode—with <code>HTTP 202</code> WAF bot-challenge detection during discovery and <code>gemini-decision-2</code> ranking when <code>&gt;6</code> references compete for the Layer 2 budget.
           </p>
         </div>
 
@@ -725,7 +729,7 @@
         <div class="card">
           <h3>06 // KEYLESS OPEN-MEDIA GROUNDING &amp; LICENSE FIREWALL (<code>cli:open-media</code>)</h3>
           <p>
-            <code>gemini-decision-1</code> (0-output-token) physical-vs-abstract subject gate + automatic <strong>Wikimedia Commons</strong>, <strong>Openverse</strong>, and government <strong>OGC Topographic WMS</strong> (<code>USGS National Map</code> <code>US-GOV-PD</code>, <code>Geonorge/Kartverket</code> <code>CC-BY-4.0</code>) reference harvesting. Enforces non-viral <code>Public Domain</code> / <code>CC0</code> / <code>PDM</code> / <code>CC-BY</code> / <code>NLOD-2.0</code> licensing by default (blocking <code>-ND</code>/<code>-NC</code>/unlabeled; <code>-SA</code> opt-in), anchors <code>16:9</code> <code>1K</code> text-free art to real landmark geometry, and embeds SHA-256 provenance + clickable attribution pills.
+            <code>gemini-decision-2</code> (0-output-token, <code>gemini-decision-1</code> fallback) physical-vs-abstract subject gate + automatic <strong>Wikimedia Commons</strong>, <strong>Openverse</strong>, and government <strong>OGC Topographic WMS</strong> (<code>USGS National Map</code> <code>US-GOV-PD</code>, <code>Geonorge/Kartverket</code> <code>CC-BY-4.0</code>) reference harvesting. Enforces non-viral <code>Public Domain</code> / <code>CC0</code> / <code>PDM</code> / <code>CC-BY</code> / <code>NLOD-2.0</code> licensing via <code>x-okstudio-license</code> by default (blocking <code>-ND</code>/<code>-NC</code>/unlabeled; <code>-SA</code> opt-in), anchors <code>16:9</code> <code>1K</code> text-free art to real landmark geometry, and embeds SHA-256 provenance + clickable attribution pills.
           </p>
         </div>
       </div>
@@ -733,7 +737,7 @@
       <h2 class="section-title"><span class="section-num">05 //</span> Standards-Locked Determinism (<code>STANDARDS_AND_REFERENCES.md</code>)</h2>
       <div class="panel">
         <p>
-          Rather than bloating prompts with brittle instructions, Open Knowledge Studio enforces <strong>Progressive Disclosure</strong> (<code>STANDARDS_AND_REFERENCES.md</code> is read on demand when extending parsers, never pasted into stage prompts), maintains a strict <strong>Server ↔ Client Mirror Rule</strong> (<code>src/okf/provenance.ts</code> ↔ <code>src/a2ui/client/studio.js</code>, verified by <strong>318/318</strong> zero-token assertions in <code>self-tests.ts</code>), and locks its 3 upstream open protocols in <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/UPSTREAM_LOCK.json"><code>UPSTREAM_LOCK.json</code> ↗</a> via <code>npm run spec:check</code> (with Git Smart-HTTP <code>info/refs</code> rate-limit resilience).
+          Rather than bloating prompts with brittle instructions, Open Knowledge Studio enforces <strong>Progressive Disclosure</strong> (<code>STANDARDS_AND_REFERENCES.md</code> is read on demand when extending parsers, never pasted into stage prompts), maintains a strict <strong>Server ↔ Client Mirror Rule</strong> (<code>src/okf/provenance.ts</code> ↔ <code>src/a2ui/client/studio.js</code>, verified by <strong>321/321</strong> zero-token assertions in <code>self-tests.ts</code>), enforces a clean <strong>OKF v0.3 §4.1 <code>x-okstudio-*</code> producer extension namespace</strong> (dropping legacy bare <code>x-*</code> fallbacks), and locks its 3 upstream open protocols in <a href="https://github.com/CatoPaus/open-knowledge-studio/blob/main/specification/UPSTREAM_LOCK.json"><code>UPSTREAM_LOCK.json</code> ↗</a> via <code>npm run spec:check</code> (with Git Smart-HTTP <code>info/refs</code> rate-limit resilience).
         </p>
         <p>
           <strong>Upstream OKF Community Field Notes:</strong> Read the full engineering write-up in <a href="https://github.com/open-knowledge-format/open-knowledge-format/discussions/49"><strong>OKF Discussion #49</strong> (<em>"Using OKF v0.3 as a compile-time epistemic gate between live research and sealed synthesis"</em>) ↗</a>—covering the sealed Stage 1 → Stage 2 chain-of-custody boundary, normalized <code>x-content-sha256</code> drift detection across <code>165</code> re-checked URLs, <code>x-adjudications</code> conflict rulings, <code>x-inline-pdf-blocked</code> + zero-dep ISO 32000-1 PDF verification, and the 4 live raw <code>/bundle/index.md</code> + zero-CDN <code>viz.html</code> + <code>A2UI v1.0</code> Studios.
@@ -751,8 +755,8 @@
           <tbody>
             <tr>
               <td><strong>3 Open Pillars + MCP Extension</strong></td>
-              <td><strong>ICM</strong> (arXiv:2603.16021) · <strong>OKF v0.3</strong> · <strong>A2UI v1.0</strong> &amp; <strong>A2UI MCP Extension v1.0</strong> (<code>a2ui://</code> + <code>_meta["org.a2ui/ui"]</code>)</td>
-              <td>5-layer filesystem-as-state-machine, fail-closed OKF v0.3 provenance with CommonMark fence guards in <code>log.md</code>, atomic RFC 6901 <code>DataModel</code> pre-validation + <code>data-a2ui-id</code> DOM stamping, interactive <code>FlowDiagram</code> ASTs, and <code>3/3</code> upstream pillar lock verification.</td>
+              <td><strong>ICM</strong> (arXiv:2603.16021) · <strong>OKF v0.3 §4.1</strong> (clean <code>x-okstudio-*</code> namespace) · <strong>A2UI v1.0</strong> &amp; <strong>A2UI MCP Extension v1.0</strong> (<code>a2ui://</code> + <code>_meta["org.a2ui/ui"]</code>)</td>
+              <td>5-layer filesystem-as-state-machine, fail-closed OKF v0.3 provenance with clean producer-prefixed <code>x-okstudio-*</code> keys (<code>x-okstudio-content-sha256</code>, <code>x-okstudio-adjudications</code>, <code>x-okstudio-license</code>, <code>x-okstudio-span-pages</code>), CommonMark fence guards in <code>log.md</code>, atomic RFC 6901 <code>DataModel</code> pre-validation, interactive <code>FlowDiagram</code> ASTs, and <code>3/3</code> upstream pillar lock verification.</td>
             </tr>
             <tr>
               <td><strong>Date, Character-Span &amp; PDF Verification</strong></td>
@@ -762,7 +766,7 @@
             <tr>
               <td><strong>Web, Drift, Geospatial &amp; Media Licensing</strong></td>
               <td><code>RFC 9110</code> · <code>FIPS 180-4 (SHA-256)</code> · <code>RFC 3986</code> · <code>W3C CSP3</code> · <code>IANA</code> / <code>RFC 6838</code> / <code>RFC 6839</code> · <code>OGC WFS 2.0 (ISO 19142)</code> · <code>OGC WMS</code> (USGS <code>US-GOV-PD</code>, Kartverket <code>CC-BY-4.0</code>) · <code>ISO 19168-1</code></td>
-              <td>Manual <code>302 Location</code> redirects (~0.5 s), <code>object-src 'none'</code> PDF block detection, parallel zero-token live source-drift auditing (<code>--check-drift</code> via <code>SHA-256</code>/<code>ETag</code>/<code>Last-Modified</code>), and a keyless Open-Media License Firewall enforcing non-viral <code>Public Domain</code>/<code>CC0</code>/<code>PDM</code>/<code>CC-BY</code>/<code>NLOD-2.0</code> assets with SHA-256 provenance pills.</td>
+              <td>Manual <code>302 Location</code> redirects (~0.5 s), <code>HTTP 202</code> WAF bot-challenge detection, <code>object-src 'none'</code> PDF block detection, parallel zero-token live source-drift auditing (<code>--check-drift</code> via <code>x-okstudio-content-sha256</code>/<code>x-okstudio-etag</code>/<code>Last-Modified</code>), and a keyless Open-Media License Firewall enforcing non-viral <code>Public Domain</code>/<code>CC0</code>/<code>PDM</code>/<code>CC-BY</code>/<code>NLOD-2.0</code> assets with SHA-256 provenance pills.</td>
             </tr>
             <tr>
               <td><strong>Algorithmic Provenance</strong></td>
@@ -777,16 +781,16 @@
             <tr>
               <td><strong>Speech, Prosody &amp; Media</strong></td>
               <td><code>W3C SSML 1.1 (&lt;say-as&gt;)</code> · <code>W3C PLS 1.0</code> · <code>ISO 80000-1 §7</code> · <code>ISO 8601-1 hh:mm</code> · <code>RFC 5322 §3.4.1</code> · <code>Unicode CLDR (UTS #35)</code> · <code>UAX #29</code> / <code>ECMA-402</code> · <code>BCP 47</code> · <code>ISO 4217</code> · <code>RIFF / WAVE (LPCM)</code></td>
-              <td>Compile-time cardinal/digit/SI-unit/email/clock normalization with <code>Intl.PluralRules</code> inflection guards &amp; <code>Intl.Segmenter</code> sentence chunking, 44-byte PCM16 WAV headers, 0-token PCM EOF cutoff gate + cosine tail taper, WebP + inline MP3 compact bundling, magic-byte MIME sniffing, and offline SVG graph fallbacks.</td>
+              <td>Compile-time cardinal/digit/SI-unit/email/clock normalization with <code>Intl.PluralRules</code> inflection guards &amp; <code>Intl.Segmenter</code> sentence chunking, year-dense chunk balancing (<code>computeEffectiveTtsSpokenLength</code>), 44-byte PCM16 WAV headers, 0-token PCM EOF cutoff gate + automatic <strong>midpoint Split-and-Stitch clipped-utterance recovery</strong> + cosine tail taper, WebP + inline MP3 compact bundling, magic-byte MIME sniffing, and offline SVG graph fallbacks.</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <h2 class="section-title"><span class="section-num">06 //</span> Live System-1 Decision Engine → System-2 Gemini 4 Trio (7 Gates)</h2>
+      <h2 class="section-title"><span class="section-num">06 //</span> Live System-1 Decision Engine (<code>gemini-decision-2</code>) → System-2 Gemini 4 Trio</h2>
       <div class="panel">
         <p>
-          <strong>Shipped in <code>src/interactions/decisions.ts</code> (0 runtime deps):</strong> Stage contracts declare <code>model: auto</code> and <code>thinkingLevel: auto</code> with a <code>minTier</code> floor (<code>light | standard | deep</code>). A provider-abstract System-1 Decision Engine (<code>OKS_DECISION_PROVIDER=google|jev|openai|auto</code> supporting Google <code>gemini-decision-1</code> on <code>POST /v1beta/decisions</code>, TypeSafe <code>Jev</code> / Cloudflare <code>Clef</code> on <code>POST /v1/systemone</code>, and OpenAI <code>gpt-6-luna</code> on <code>POST /v1/decisions</code>, with automatic <code>gemini-4-hydrogen</code> <code>LOW</code> fallback) evaluates <code>noul</code>, <code>choice</code>, and <code>score</code> checkpoints in a single forward pass at <strong>0 output tokens</strong> and logs every calibrated probability on disk in <code>decision_trace.json</code>:
+          <strong>Shipped in <code>src/interactions/decisions.ts</code> (0 runtime deps):</strong> Stage contracts declare <code>model: auto</code> and <code>thinkingLevel: auto</code> with a <code>minTier</code> floor (<code>light | standard | deep</code>). A provider-abstract System-1 Decision Engine (<code>OKS_DECISION_PROVIDER=google|jev|openai|auto</code> defaulting to Google <strong><code>gemini-decision-2</code></strong> on <code>POST /v1beta/decisions</code> with a <code>262,144</code>-token context window and automatic <code>gemini-decision-1</code> fallback on <code>404/429/5xx</code>, plus TypeSafe <code>Jev</code> / Cloudflare <code>Clef</code> on <code>POST /v1/systemone</code>, OpenAI <code>gpt-6-luna</code> on <code>POST /v1/decisions</code>, and <code>gemini-4-hydrogen</code> <code>LOW</code> fallback) evaluates <code>noul</code>, <code>choice</code>, and <code>score</code> checkpoints in a single forward pass at <strong>0 output tokens</strong> and logs every calibrated probability on disk in <code>decision_trace.json</code>:
         </p>
       </div>
       <div class="grid-3">
@@ -821,14 +825,14 @@
         <div class="card">
           <h3>05 // OPEN-MEDIA SUBJECT &amp; VISUAL SCRIBBLE QA</h3>
           <p>
-            0-output-token <code>gemini-decision-1</code> physical-vs-abstract gating steers keyless Open-Media landmark harvesting (<code>cli:open-media</code>), while native multimodal inspection (<code>03_visuals_qa_*</code>) checks every <code>16:9</code> <code>1K</code> illustration for leaked text/scribbles (<code>&gt;= 0.65</code>)—achieving <strong>25/25</strong> first-pass text-free renders across all 4 live showcases.
+            0-output-token <code>gemini-decision-2</code> physical-vs-abstract gating steers keyless Open-Media landmark harvesting (<code>cli:open-media</code>), while native multimodal inspection (<code>03_visuals_qa_*</code>) checks every <code>16:9</code> <code>1K</code> illustration for leaked text/scribbles (<code>&gt;= 0.65</code>)—achieving <strong>25/25</strong> first-pass text-free renders across all 4 live showcases.
           </p>
         </div>
 
         <div class="card">
-          <h3>06 &amp; 07 // VOICE LOCK, PCM GATE &amp; DIRECTOR</h3>
+          <h3>06 &amp; 07 // VOICE LOCK, SPLIT-AND-STITCH TTS &amp; DIRECTOR</h3>
           <p>
-            3-stage Voice-Lock lexical QA (<code>04_audio_voice_lock_qa</code>) + a <code>0</code>-token PCM EOF cutoff gate &amp; cosine tail taper guard every WAV, while <code>04_audio_voice_director</code> assigns <code>primary</code> vs. <code>secondary</code> speaker in ~150 ms at 0 output tokens.
+            3-stage Voice-Lock lexical QA (<code>04_audio_voice_lock_qa</code>) + a <code>0</code>-token PCM EOF cutoff gate &amp; <code>gemini-decision-2</code> Audio QA auto-recover clipped utterances via <strong>midpoint Split-and-Stitch</strong> (with year-dense chunk balancing), while <code>04_audio_voice_director</code> assigns <code>primary</code> vs. <code>secondary</code> speaker in ~150 ms at 0 output tokens.
           </p>
         </div>
       </div>
@@ -854,13 +858,13 @@
           <tbody>
             <tr>
               <td><strong>Pre-Flight &amp; Corpus Ingest (~3 s · 0 tokens)</strong></td>
-              <td>Dual-Axis Discovery + Synthesized MCPs + <code>cli:ingest</code> + <code>gemini-decision-1</code></td>
-              <td>Audits <code>robots.txt</code>, queries statutory/entity/cadastral/LiDAR Open Data APIs via scaffolded zero-dep MCPs, aligns local PDFs/private corpora with <code>google/langextract</code>-compatible DP + Token-LCS <code>[start, end)</code> spans, ranks <code>&gt;6</code> references via System-1, and hydrates OKF v0.3 Layer 2 <code>references/*.md</code>.</td>
+              <td>Dual-Axis Discovery + Synthesized MCPs + <code>cli:ingest</code> + <code>gemini-decision-2</code></td>
+              <td>Audits <code>robots.txt</code>, detects <code>HTTP 202</code> WAF bot challenges, queries statutory/entity/cadastral/LiDAR Open Data APIs via scaffolded zero-dep MCPs, aligns local PDFs/private corpora with <code>google/langextract</code>-compatible DP + Token-LCS <code>[start, end)</code> spans, ranks <code>&gt;6</code> references via System-1, and hydrates OKF v0.3 §4.1 Layer 2 <code>references/*.md</code>.</td>
             </tr>
             <tr>
               <td><strong>Stage 1 — Research + Turn-2 Gap Resolver</strong></td>
               <td><code>model: auto</code> (<code>minTier: standard</code> -&gt; <code>gemini-4-neon</code> / <code>carbon</code> <code>HIGH</code> + Search + <code>system_input</code>)</td>
-              <td>Streams SSE thoughts &amp; findings, resolves grounding redirects, runs full-batch <code>gemini-decision-1</code> provenance + gap-solvability scoring, closes public gaps in Turn-2 <code>system_input</code>, synthesizes non-English <code>_config/locale.json</code> via <code>gemini-4-hydrogen</code>, and writes <code>research_summary.md</code> + <code>decision_trace.json</code>.</td>
+              <td>Streams SSE thoughts &amp; findings, resolves grounding redirects, runs full-batch <code>gemini-decision-2</code> provenance + gap-solvability scoring, closes public gaps in Turn-2 <code>system_input</code>, synthesizes non-English <code>_config/locale.json</code> via <code>gemini-4-hydrogen</code>, and writes <code>research_summary.md</code> + <code>decision_trace.json</code>.</td>
             </tr>
             <tr>
               <td><strong>Human Intermission or Unattended AUTO</strong></td>
@@ -870,17 +874,17 @@
             <tr>
               <td><strong>Stage 2 — Sealed Synthesis &amp; Editorial UX</strong></td>
               <td><code>model: auto</code> (<code>minTier: light</code> -&gt; <code>gemini-4-hydrogen</code> / <code>neon</code> / <code>carbon</code> · zero web access)</td>
-              <td>Executes inside a sealed zero-web sandbox against verified OKF artifacts &amp; <code>x-adjudications</code> only, compiling strict <code>JSON Schema 2020-12</code> modules into a <strong><code>1100px</code> centered editorial reading measure</strong> with responsive auto-stacking <code>FlowDiagram</code> AST cards, pipe-safe GFM table citations, scenarios, quizzes, and validated <code>[^id]</code> source chips + <code>[Page N]</code> PDF jump badges.</td>
+              <td>Executes inside a sealed zero-web sandbox against verified OKF artifacts &amp; <code>x-okstudio-adjudications</code> only, strips any leaked trailing JSON delimiter fragments on titles (<code>stripTrailingJsonDelimiterLeak</code>), and compiles strict <code>JSON Schema 2020-12</code> modules into a <strong><code>1100px</code> centered editorial reading measure</strong> with responsive auto-stacking <code>FlowDiagram</code> AST cards, pipe-safe GFM table citations, scenarios, quizzes, and validated <code>[^id]</code> source chips + <code>[Page N]</code> PDF jump badges.</td>
             </tr>
             <tr>
               <td><strong>Stage 3 — Open-Media Firewall &amp; 1K Visuals</strong></td>
-              <td><code>cli:open-media</code> + <code>gemini-nano-banana-3</code> + <code>gemini-decision-1</code></td>
-              <td>Harvests non-viral licensed Wikimedia Commons, Openverse &amp; OGC Topographic WMS references (blocking <code>-ND</code>/<code>-NC</code>/unlabeled), anchors <code>16:9</code> <code>1K</code> text-free illustrations to real landmark geometry &amp; LiDAR scale, embeds SHA-256 provenance + clickable attribution pills, and guards every canvas with System-1 scribble QA.</td>
+              <td><code>cli:open-media</code> + <code>gemini-nano-banana-3</code> + <code>gemini-decision-2</code></td>
+              <td>Harvests non-viral licensed Wikimedia Commons, Openverse &amp; OGC Topographic WMS references (enforcing <code>x-okstudio-license</code>, blocking <code>-ND</code>/<code>-NC</code>/unlabeled), anchors <code>16:9</code> <code>1K</code> text-free illustrations to real landmark geometry &amp; LiDAR scale, embeds SHA-256 provenance + clickable attribution pills, and guards every canvas with System-1 scribble QA.</td>
             </tr>
             <tr>
-              <td><strong>Stage 4 — Studio Narration</strong></td>
-              <td><code>gemini-3.8-flash-tts</code> + <code>/v1beta/voices</code> or Open-TTS HTTP</td>
-              <td>Compiles numbers/units/emails via W3C SSML 1.1 &amp; PLS 1.0, verifies non-English Voice Locks via 3-stage lexical QA + 0-token PCM EOF cutoff gate &amp; cosine tail taper, runs <code>gemini-decision-1</code> dual-voice routing (or auto-discovered Open-TTS), and packs audio cleanly under <code>--compact-media</code>.</td>
+              <td><strong>Stage 4 — Studio Narration &amp; Split-and-Stitch QA</strong></td>
+              <td><code>gemini-3.8-flash-tts</code> + <code>/v1beta/voices</code> or Open-TTS HTTP + <code>gemini-decision-2</code></td>
+              <td>Compiles numbers/units/emails via W3C SSML 1.1 &amp; PLS 1.0, balances year-dense utterances, verifies Voice Locks via 3-stage lexical QA + 0-token PCM EOF cutoff gate with automatic <strong>midpoint Split-and-Stitch recovery</strong> on clipped segments, runs <code>gemini-decision-2</code> dual-voice routing (or auto-discovered Open-TTS), and packs audio cleanly under <code>--compact-media</code>.</td>
             </tr>
             <tr>
               <td><strong>1-Click GitHub Pages &amp; AI-Crawler Endpoints</strong></td>
@@ -903,8 +907,8 @@
           <p><code>npm run cli:validate-icm</code> / <code>oks_validate_icm</code> (<code>&lt;15 ms</code>, <code>0</code> tokens): audits Layers 0–3, prompt contracts, <code>{{placeholder}}</code> allowlists, forbidden <code>temperature</code>/<code>topP</code>/<code>topK</code>, <code>&lt;= 80</code>-char <code>04_audio.md</code> anti-drift, and <code>locale.json</code> <code>{token}</code> parity before spending a single token.</p>
         </div>
         <div class="card">
-          <h3>LIVE HTTP DRIFT &amp; LINK-ROT AUDIT</h3>
-          <p><code>npm run cli:drift</code> / <code>oks_check_drift</code> (<code>0</code> tokens): parallel HTTP <code>HEAD</code>/<code>Range</code> checks across <code>workspace/bundle/</code> comparing normalized <code>FIPS 180-4</code> <code>SHA-256</code> (<code>x-content-sha256</code>), <code>ETag</code>, and <code>Last-Modified</code>—flagging <code>unchanged</code>, <code>modified</code>, or <code>404</code>/<code>410</code>.</p>
+          <h3>LIVE HTTP DRIFT &amp; WAF GUARD</h3>
+          <p><code>npm run cli:drift</code> / <code>oks_check_drift</code> (<code>0</code> tokens): parallel HTTP <code>HEAD</code>/<code>Range</code> checks with <code>HTTP 202</code> WAF bot-challenge detection across <code>workspace/bundle/</code> comparing normalized <code>FIPS 180-4</code> <code>SHA-256</code> (<code>x-okstudio-content-sha256</code>), <code>x-okstudio-etag</code>, and <code>Last-Modified</code>—flagging <code>unchanged</code>, <code>modified</code>, or <code>404</code>/<code>410</code>.</p>
         </div>
         <div class="card">
           <h3>BUNDLE INVENTORY &amp; OVERLAP</h3>
@@ -916,7 +920,7 @@
       <div class="grid-3">
         <div class="card">
           <h3>ZERO-NODE_MODULES RUNTIME</h3>
-          <p>Runs natively on <strong>Node.js v22.15+ / v24+</strong> via <code>bin/oks.mjs</code> using native TypeScript type-stripping, <code>node:module</code> <code>registerHooks</code>, and built-in <code>fetch</code>—backed by <strong>318/318</strong> zero-token self-tests (<code>--test</code>).</p>
+          <p>Runs natively on <strong>Node.js v22.15+ / v24+</strong> via <code>bin/oks.mjs</code> using native TypeScript type-stripping, <code>node:module</code> <code>registerHooks</code>, and built-in <code>fetch</code>—backed by <strong>321/321</strong> zero-token self-tests (<code>--test</code>).</p>
         </div>
         <div class="card">
           <h3>FOLDER-NAME STEERING · HUMAN OR AUTO</h3>
